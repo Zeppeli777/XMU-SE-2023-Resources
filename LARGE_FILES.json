@@ -1,0 +1,259 @@
+{
+  "tag": "large-files-v1",
+  "count": 36,
+  "total_bytes": 516293299,
+  "files": [
+    {
+      "original_path": "专业课程/大三上/JavaEE/lab4-test-jtl/带Redis线程池1000.zip",
+      "asset": "带Redis线程池1000.zip",
+      "size_bytes": 15192942,
+      "sha256": "b8865aaed084a92f836154e063fb94bb8638ef951e393d2c95c278b9d246f9fc",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E5%B8%A6Redis%E7%BA%BF%E7%A8%8B%E6%B1%A01000.zip"
+    },
+    {
+      "original_path": "专业课程/大三上/JavaEE/lab4-test-jtl/线程池1000.zip",
+      "asset": "线程池1000.zip",
+      "size_bytes": 14376003,
+      "sha256": "98e4b1b1a2fda3fc30f6f34a6c33d37984575e21968d5b3ae8dc927bdec96278",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%BA%BF%E7%A8%8B%E6%B1%A01000.zip"
+    },
+    {
+      "original_path": "专业课程/大三上/JavaEE/lab4-test-jtl/线程池600.zip",
+      "asset": "线程池600.zip",
+      "size_bytes": 5986813,
+      "sha256": "8969a49e6bcee763a504b4d2b1dec52bac32de965dee9667cc18bc9ab2379f14",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%BA%BF%E7%A8%8B%E6%B1%A0600.zip"
+    },
+    {
+      "original_path": "专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案1.png",
+      "asset": "OOAD2024参考答案1.png",
+      "size_bytes": 7337141,
+      "sha256": "1b0c684d2a3c4fd2b329a3cdab01ef787818436ab876f3362659428cdffabe5f",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%881.png"
+    },
+    {
+      "original_path": "专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案2.png",
+      "asset": "OOAD2024参考答案2.png",
+      "size_bytes": 7016954,
+      "sha256": "03f2ec1edc855f30ab598c0d1405d149c5b7a5cd78ea128b5ae7df4cd9b41bb3",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%882.png"
+    },
+    {
+      "original_path": "专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案3.png",
+      "asset": "OOAD2024参考答案3.png",
+      "size_bytes": 5534204,
+      "sha256": "005ee9fc3ddc922246a0388894536f640c2e7b3a7b3ff9bf39ad26d9ec27d73a",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%883.png"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验2/【学号】_【姓名】.docx",
+      "asset": "【学号】_【姓名】.docx",
+      "size_bytes": 5801425,
+      "sha256": "94003a1af76237409635abb78a95022793a257779e10e41292e9c036f9eca6ff",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91_%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91.docx"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验3/实验3/exp3.pptx",
+      "asset": "exp3.pptx",
+      "size_bytes": 10518837,
+      "sha256": "a0e4b30b191d81751decd16b96710c7dbeacaf98249c4d83f5ec12018b36fc29",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/exp3.pptx"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验6/附加作业动画.gif",
+      "asset": "附加作业动画.gif",
+      "size_bytes": 8814073,
+      "sha256": "c44481cff278c183608f7a380ac0132a3d9a7667d238752a61ebd0cb55332a3f",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E9%99%84%E5%8A%A0%E4%BD%9C%E4%B8%9A%E5%8A%A8%E7%94%BB.gif"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验7/ImageMagick-7.1.1-47-Q16-x64-dll.exe",
+      "asset": "ImageMagick-7.1.1-47-Q16-x64-dll.exe",
+      "size_bytes": 23282136,
+      "sha256": "4dc03022170c1711d2c91603ca27848bc5e22253cce8222b924659015653688a",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ImageMagick-7.1.1-47-Q16-x64-dll.exe"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验7/task1演示视频.mp4",
+      "asset": "task1演示视频.mp4",
+      "size_bytes": 6549488,
+      "sha256": "64f85973c986aeb2e771b7762210746dedaf79db102f47a8f894596f60317eab",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/task1%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验7/task2演示视频.mp4",
+      "asset": "task2演示视频.mp4",
+      "size_bytes": 32830528,
+      "sha256": "72088c77e1d2df09d5aa208aee36c2cc84d848d5ef1962600366dd277da2c33c",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/task2%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验7/贝塞尔曲面优秀案例.mp4",
+      "asset": "贝塞尔曲面优秀案例.mp4",
+      "size_bytes": 95520036,
+      "sha256": "dc2361109a244b4a336e297f26291d42b2c0815e119b5036a86fdd46ecda727a",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E8%B4%9D%E5%A1%9E%E5%B0%94%E6%9B%B2%E9%9D%A2%E4%BC%98%E7%A7%80%E6%A1%88%E4%BE%8B.mp4"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验（个人答案）/exp2打包/【学号】_【姓名】.zip",
+      "asset": "【学号】_【姓名】.zip",
+      "size_bytes": 5847601,
+      "sha256": "bb31714933da066e9a833a093cdd66cee49c3f8596fd31fcfc8348ec844f685b",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91_%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91.zip"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/实验（个人答案）/exp2打包/【学号】_【姓名】_实验2报告.docx",
+      "asset": "【学号】_【姓名】_实验2报告.docx",
+      "size_bytes": 5801425,
+      "sha256": "94003a1af76237409635abb78a95022793a257779e10e41292e9c036f9eca6ff",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91_%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91_%E5%AE%9E%E9%AA%8C2%E6%8A%A5%E5%91%8A.docx"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/课件/L6 shading1.pptx",
+      "asset": "L6 shading1.pptx",
+      "size_bytes": 5517357,
+      "sha256": "3d7b7e7c3e23d8162f34d1fdea1a4bc7de7f4688664ffa1657fa70103247f200",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L6%20shading1.pptx"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/课件/L8 Geometry.pptx",
+      "asset": "L8 Geometry.pptx",
+      "size_bytes": 26570802,
+      "sha256": "177424dacb05cb6bd93a1b494fee1accc6834b417f6878f3d79f116efd3d07de",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L8%20Geometry.pptx"
+    },
+    {
+      "original_path": "专业课程/大二下/图形学/课件/L9 Animation.zip",
+      "asset": "L9 Animation.zip",
+      "size_bytes": 28058990,
+      "sha256": "1d5619de7ce56d774828eb41cec56c05fe9cadf64375b5f858062438ea478d9e",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L9%20Animation.zip"
+    },
+    {
+      "original_path": "专业课程/大二下/数据库系统概论/作业/第一章作业-【姓名】-【学号】.docx",
+      "asset": "第一章作业-【姓名】-【学号】.docx",
+      "size_bytes": 4694610,
+      "sha256": "9e70c516aa9cf48dcf7e6b76518b5bfbff19d50c59e8952a2b33ade5e804bca8",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%AC%AC%E4%B8%80%E7%AB%A0%E4%BD%9C%E4%B8%9A-%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91-%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91.docx"
+    },
+    {
+      "original_path": "专业课程/大二下/数据库系统概论/课件/3.2 补充openGauss SQL.pptx",
+      "asset": "3.2 补充openGauss SQL.pptx",
+      "size_bytes": 7036838,
+      "sha256": "f135f826b242fa4ac5fb4850f927b8da51bb53441ce8be781a9fdf909ae88f22",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/3.2%20%E8%A1%A5%E5%85%85openGauss%20SQL.pptx"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Exp4.zip",
+      "asset": "Exp4.zip",
+      "size_bytes": 9550831,
+      "sha256": "8d3d217f306371a322e1f65fcf765547f8e046113a537c35f5302001ebd00e4f",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Exp4.zip"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Exp7.zip",
+      "asset": "Exp7.zip",
+      "size_bytes": 6192655,
+      "sha256": "d7172fe8289cf00a4f7b3a4a5fe69fb1e0d3525675a88bb62ee5330bbb03d5ff",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Exp7.zip"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/ProjectInfo.pdf",
+      "asset": "ProjectInfo.pdf",
+      "size_bytes": 10357444,
+      "sha256": "d579f22bbfe6e9e08f64fe6fb34218a0ba8e915a0546cefd06d43875183294bf",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ProjectInfo.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Tutorial-1.pdf",
+      "asset": "Tutorial-1.pdf",
+      "size_bytes": 10268717,
+      "sha256": "733670f26587ad9be75567bc6b3bd0fdb6c1683d854d0343388882f8c57ed9dc",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-1.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Tutorial-3.pdf",
+      "asset": "Tutorial-3.pdf",
+      "size_bytes": 8071911,
+      "sha256": "1a3092e717ed682892d790b1c381d62ef6715e2312f7de8bf58af2488c200b06",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-3.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Tutorial-4.pdf",
+      "asset": "Tutorial-4.pdf",
+      "size_bytes": 12631353,
+      "sha256": "58862583107975fe45449cc3f720f7baffc9d8626dce1c5d2b163a39a2ec492a",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-4.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Tutorial-5.pdf",
+      "asset": "Tutorial-5.pdf",
+      "size_bytes": 17665407,
+      "sha256": "99939e38401b3fd78cb3277647f55d1a696f63769f44173f53036c208d7ee4a8",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-5.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/游戏设计/Tutorial-6.pdf",
+      "asset": "Tutorial-6.pdf",
+      "size_bytes": 13013790,
+      "sha256": "1880474fa433b8c0ce11da317fa051d9e811a191be5cdcaa958578507ce22376",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-6.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/计算机组成原理/实验/第4次实验.zip",
+      "asset": "第4次实验.zip",
+      "size_bytes": 8204651,
+      "sha256": "9e59661fda598441e591ad981fb39c2ab26fa334d23dfe9345c7a426013e57a8",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%AC%AC4%E6%AC%A1%E5%AE%9E%E9%AA%8C.zip"
+    },
+    {
+      "original_path": "专业课程/大二下/计算机网络/slides/integrated-printable-version.pdf",
+      "asset": "integrated-printable-version.pdf",
+      "size_bytes": 8802771,
+      "sha256": "87a536e2cc9ed7c0c513178388cc030dcfa7e6daa9202e1a06c5de02c73ec03e",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/integrated-printable-version.pdf"
+    },
+    {
+      "original_path": "专业课程/大二下/计算机网络/计算机网络课程实验手册（20220412）.pdf",
+      "asset": "计算机网络课程实验手册（20220412）.pdf",
+      "size_bytes": 12074778,
+      "sha256": "ed2ea206f6e7e220dc4b0dcc73462f26ee20879c34459fc2fc79b2b63d9cca5d",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E8%AF%BE%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%89%8B%E5%86%8C%EF%BC%8820220412%EF%BC%89.pdf"
+    },
+    {
+      "original_path": "专业课程/大二小学期/java程序设计实践/12+第12组.docx",
+      "asset": "12+第12组.docx",
+      "size_bytes": 13098390,
+      "sha256": "a6ae19f163ab0964251fd18f14e17a3f34e0c5856fe4d0b16d1877b7ddea92de",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/12%2B%E7%AC%AC12%E7%BB%84.docx"
+    },
+    {
+      "original_path": "专业课程/大二小学期/java程序设计实践/Linux实训安排.docx",
+      "asset": "Linux实训安排.docx",
+      "size_bytes": 33432999,
+      "sha256": "350e5b43982cef05c46c543462b554557c75cfcc70a5922cd893ddd71b75a3bf",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Linux%E5%AE%9E%E8%AE%AD%E5%AE%89%E6%8E%92.docx"
+    },
+    {
+      "original_path": "攻略/校内资源使用/官方材料/2023新生入馆培训-9.28版.pdf",
+      "asset": "2023新生入馆培训-9.28版.pdf",
+      "size_bytes": 13946446,
+      "sha256": "97cb6d777d131dba88eaf4555455458a53411a0d5b6b754daddf6ece4960ef5f",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/2023%E6%96%B0%E7%94%9F%E5%85%A5%E9%A6%86%E5%9F%B9%E8%AE%AD-9.28%E7%89%88.pdf"
+    },
+    {
+      "original_path": "校选/数据可视化表达基础/Python数据分析基础教程：NumPy学习指南（第2版）.pdf",
+      "asset": "Python数据分析基础教程：NumPy学习指南（第2版）.pdf",
+      "size_bytes": 5620861,
+      "sha256": "0127f2165a7f01bd0eebd4517ef447cdc3e895cb8c8319c31332dde7fd205a97",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Python%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B%EF%BC%9ANumPy%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89.pdf"
+    },
+    {
+      "original_path": "校选/数据可视化表达基础/《对比Excel，轻松学习Python数据分析》.pdf",
+      "asset": "《对比Excel，轻松学习Python数据分析》.pdf",
+      "size_bytes": 11072092,
+      "sha256": "fd4ab218dc154816f57a6981d69a892b4e41eee82643c588c11a094dbbcf2812",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%8A%E5%AF%B9%E6%AF%94Excel%EF%BC%8C%E8%BD%BB%E6%9D%BE%E5%AD%A6%E4%B9%A0Python%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E3%80%8B.pdf"
+    }
+  ]
+}

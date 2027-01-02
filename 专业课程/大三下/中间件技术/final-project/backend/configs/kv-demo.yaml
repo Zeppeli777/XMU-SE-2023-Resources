@@ -1,0 +1,34 @@
+name: "kv-integration-demo"
+nodes:
+  - id: ingest
+    type: task
+    action: react_ingest
+    value: "来源: 本地演示; 要求: 演示通过注册中心发现 KV 服务并完成读写校验。"
+  - id: plan
+    type: task
+    action: react_plan
+  - id: discover
+    type: task
+    action: discover_kv
+  - id: set_value
+    type: task
+    action: kv_set
+    key: workflow-demo
+    value: ready
+  - id: verify_value
+    type: task
+    action: kv_get
+    key: workflow-demo
+    expect: ready
+  - id: report
+    type: task
+    action: react_report
+  - id: review
+    type: task
+    action: react_review
+  - id: approve
+    type: approval
+    message: "请确认 KV 集成演示结果、报告草稿与审核结论后决定是否归档。"
+  - id: archive
+    type: task
+    action: react_archive

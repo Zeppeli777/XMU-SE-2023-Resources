@@ -1,0 +1,39 @@
+# L2 容器编排路径：web + mysql 两容器，验证容器间通信
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: messageboard:1.0
+    container_name: messageboard-web
+    ports:
+      - "8080:5000"   # 宿主机 5000 被 AirPlay 接收器占用，映射到 8080
+    environment:
+      DB_DRIVER: mysql
+      DB_HOST: mysql
+      DB_PORT: "3306"
+      DB_NAME: messageboard
+      DB_USER: root
+      DB_PASSWORD: mbs3cret
+      APP_GREETING: "Hello from Docker Compose!"
+      PLATFORM: docker-compose
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  mysql:
+    image: mysql:8.0
+    container_name: messageboard-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: mbs3cret
+      MYSQL_DATABASE: messageboard
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-pmbs3cret"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  mysql_data:

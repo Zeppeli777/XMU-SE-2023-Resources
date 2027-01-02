@@ -1,0 +1,36 @@
+name: "assignment-multi-agent-demo"
+nodes:
+  - id: ingest
+    type: task
+    action: react_ingest
+    value: "source: inline; requirement: 获取作业要求，完成解答或代码实现、测试与课程报告，人工确认后归档知识与写作风格。"
+  - id: analyze
+    type: task
+    action: react_analyze
+  - id: style
+    type: task
+    action: react_style
+  - id: plan
+    type: task
+    action: react_plan
+  - id: research
+    type: task
+    action: react_research
+  - id: execute
+    type: task
+    action: react_execute
+  - id: report
+    type: task
+    action: react_report
+  - id: review
+    type: task
+    action: react_review
+  - id: revise
+    type: task
+    action: react_revise
+  - id: approve
+    type: approval
+    message: "请确认作业解答、生成文件、课程报告与审核结论，然后决定是否归档。"
+  - id: archive
+    type: task
+    action: react_archive

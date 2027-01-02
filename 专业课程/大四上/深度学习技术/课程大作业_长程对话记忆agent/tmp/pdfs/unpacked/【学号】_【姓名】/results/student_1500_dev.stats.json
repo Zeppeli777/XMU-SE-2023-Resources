@@ -1,0 +1,182 @@
+{
+  "method": "student",
+  "answerer": "student",
+  "memory_budget": 1500,
+  "retrieval_budget": 800,
+  "cases": [
+    {
+      "case_id": "CASE_D01",
+      "initial_memory_tokens": 1493,
+      "final_memory_tokens": 1497
+    },
+    {
+      "case_id": "CASE_D02",
+      "initial_memory_tokens": 1500,
+      "final_memory_tokens": 1497
+    }
+  ],
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "ollama_version": "0.40.5",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 96
+  },
+  "prediction_seconds": 26.78,
+  "session_tokens": [
+    {
+      "session_id": "CASE_D01-S01",
+      "tokens": 279
+    },
+    {
+      "session_id": "CASE_D01-S02",
+      "tokens": 777
+    },
+    {
+      "session_id": "CASE_D01-S03",
+      "tokens": 1419
+    },
+    {
+      "session_id": "CASE_D01-S04",
+      "tokens": 1494
+    },
+    {
+      "session_id": "CASE_D01-S05",
+      "tokens": 1491
+    },
+    {
+      "session_id": "CASE_D01-S06",
+      "tokens": 1491
+    },
+    {
+      "session_id": "CASE_D01-S07",
+      "tokens": 1494
+    },
+    {
+      "session_id": "CASE_D01-S08",
+      "tokens": 1500
+    },
+    {
+      "session_id": "CASE_D01-S09",
+      "tokens": 1487
+    },
+    {
+      "session_id": "CASE_D01-S10",
+      "tokens": 1497
+    },
+    {
+      "session_id": "CASE_D01-S11",
+      "tokens": 1487
+    },
+    {
+      "session_id": "CASE_D01-S12",
+      "tokens": 1490
+    },
+    {
+      "session_id": "CASE_D01-S13",
+      "tokens": 1493
+    },
+    {
+      "session_id": "CASE_D01-S14",
+      "tokens": 1482
+    },
+    {
+      "session_id": "CASE_D01-S15",
+      "tokens": 1490
+    },
+    {
+      "session_id": "CASE_D01-S16",
+      "tokens": 1485
+    },
+    {
+      "session_id": "CASE_D01-S17",
+      "tokens": 1493
+    },
+    {
+      "session_id": "CASE_D01-S18",
+      "tokens": 1499
+    },
+    {
+      "session_id": "CASE_D01-S19",
+      "tokens": 1497
+    },
+    {
+      "session_id": "CASE_D02-S01",
+      "tokens": 538
+    },
+    {
+      "session_id": "CASE_D02-S02",
+      "tokens": 944
+    },
+    {
+      "session_id": "CASE_D02-S03",
+      "tokens": 1338
+    },
+    {
+      "session_id": "CASE_D02-S04",
+      "tokens": 1499
+    },
+    {
+      "session_id": "CASE_D02-S05",
+      "tokens": 1494
+    },
+    {
+      "session_id": "CASE_D02-S06",
+      "tokens": 1487
+    },
+    {
+      "session_id": "CASE_D02-S07",
+      "tokens": 1497
+    },
+    {
+      "session_id": "CASE_D02-S08",
+      "tokens": 1491
+    },
+    {
+      "session_id": "CASE_D02-S09",
+      "tokens": 1495
+    },
+    {
+      "session_id": "CASE_D02-S10",
+      "tokens": 1491
+    },
+    {
+      "session_id": "CASE_D02-S11",
+      "tokens": 1483
+    },
+    {
+      "session_id": "CASE_D02-S12",
+      "tokens": 1492
+    },
+    {
+      "session_id": "CASE_D02-S13",
+      "tokens": 1500
+    },
+    {
+      "session_id": "CASE_D02-S14",
+      "tokens": 1496
+    },
+    {
+      "session_id": "CASE_D02-S15",
+      "tokens": 1495
+    },
+    {
+      "session_id": "CASE_D02-S16",
+      "tokens": 1495
+    },
+    {
+      "session_id": "CASE_D02-S17",
+      "tokens": 1495
+    },
+    {
+      "session_id": "CASE_D02-S18",
+      "tokens": 1493
+    },
+    {
+      "session_id": "CASE_D02-S19",
+      "tokens": 1497
+    }
+  ]
+}

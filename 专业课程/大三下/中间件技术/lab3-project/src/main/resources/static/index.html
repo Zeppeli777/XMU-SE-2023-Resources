@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimax AI 编程助手</title>
+    <!-- Vue 3 -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    <!-- Element Plus -->
+    <link rel="stylesheet" href="https://unpkg.com/element-plus/dist/index.css">
+    <script src="https://unpkg.com/element-plus"></script>
+    <!-- Marked.js for Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Highlight.js for code highlighting (with auto-register) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        #app {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .main-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .mode-tabs {
+            background: #f8f9fa;
+            padding: 20px 20px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .content-area {
+            padding: 30px;
+        }
+
+        .input-section {
+            margin-bottom: 20px;
+        }
+
+        .input-section label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .prompt-input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .prompt-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .button-section {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .submit-btn {
+            flex: 1;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .clear-btn {
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #666;
+            background: #f0f0f0;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .clear-btn:hover {
+            background: #e0e0e0;
+        }
+
+        .result-section {
+            margin-top: 30px;
+        }
+
+        .result-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .result-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .result-meta {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .duration-badge {
+            padding: 5px 12px;
+            background: #e8f5e9;
+            color: #2e7d32;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .result-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            min-height: 200px;
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .result-content {
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .result-content pre {
+            background: #282c34;
+            color: #abb2bf;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+
+        .result-content code {
+            font-family: 'Consolas', 'Monaco', monospace;
+        }
+
+        .result-content p {
+            margin: 10px 0;
+        }
+
+        .result-content ul, .result-content ol {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+
+        .result-content li {
+            margin: 5px 0;
+        }
+
+        .loading-overlay {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 200px;
+        }
+
+        .error-card {
+            background: #ffebee;
+            border: 1px solid #ef5350;
+            border-radius: 8px;
+            padding: 20px;
+            color: #c62828;
+        }
+
+        .error-card .el-icon {
+            margin-right: 10px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .empty-state .el-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        /* Highlight.js theme overrides */
+        .hljs {
+            background: #282c34 !important;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <div class="header">
+            <h1>Minimax AI 编程助手</h1>
+            <p>基于 Minimax 大模型的智能代码生成与问答服务</p>
+        </div>
+
+        <div class="main-card">
+            <div class="mode-tabs">
+                <el-radio-group v-model="mode" size="large">
+                    <el-radio-button label="code">
+                        <el-icon><Code /></el-icon> 代码生成
+                    </el-radio-button>
+                    <el-radio-button label="general">
+                        <el-icon><ChatDotRound /></el-icon> 智能问答
+                    </el-radio-button>
+                </el-radio-group>
+            </div>
+
+            <div class="content-area">
+                <div class="input-section">
+                    <label>{{ mode === 'code' ? '请描述您需要的代码功能：' : '请输入您的问题：' }}</label>
+                    <textarea
+                        class="prompt-input"
+                        v-model="prompt"
+                        :placeholder="mode === 'code' ? '例如：用Java写一个单例模式' : '例如：什么是Spring Boot？'"
+                        @keydown.ctrl.enter="submit"
+                        @keydown.meta.enter="submit"
+                    ></textarea>
+                </div>
+
+                <div class="button-section">
+                    <button class="submit-btn" @click="submit" :disabled="loading || !prompt.trim()">
+                        <span v-if="loading">处理中...</span>
+                        <span v-else>提交请求</span>
+                    </button>
+                    <button class="clear-btn" @click="clearResult">清空结果</button>
+                </div>
+
+                <div class="result-section" v-if="loading">
+                    <div class="loading-overlay">
+                        <el-icon class="is-loading" style="font-size: 40px; color: #667eea;">
+                            <Loading />
+                        </el-icon>
+                    </div>
+                </div>
+
+                <div class="result-section" v-else-if="error">
+                    <div class="error-card">
+                        <p><el-icon><WarningFilled /></el-icon> {{ error }}</p>
+                    </div>
+                </div>
+
+                <div class="result-section" v-else-if="result">
+                    <div class="result-header">
+                        <span class="result-title">返回结果</span>
+                        <div class="result-meta">
+                            <span class="duration-badge" v-if="duration">{{ duration }}ms</span>
+                        </div>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-content" v-html="renderedResult"></div>
+                    </div>
+                </div>
+
+                <div class="result-section" v-else>
+                    <div class="empty-state">
+                        <el-icon><ChatLineSquare /></el-icon>
+                        <p>输入内容后点击"提交请求"开始对话</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const { createApp, ref, computed } = Vue;
+
+        // Configure marked for safe rendering
+        marked.setOptions({
+            highlight: function(code, lang) {
+                if (lang && hljs.getLanguage(lang)) {
+                    try {
+                        return hljs.highlight(code, { language: lang }).value;
+                    } catch (e) {}
+                }
+                return hljs.highlightAuto(code).value;
+            },
+            breaks: true,
+            gfm: true
+        });
+
+        const app = createApp({
+            setup() {
+                const mode = ref('code');
+                const prompt = ref('');
+                const result = ref('');
+                const loading = ref(false);
+                const error = ref('');
+                const duration = ref(null);
+
+                const renderedResult = computed(() => {
+                    if (!result.value) return '';
+                    return marked.parse(result.value);
+                });
+
+                const submit = async () => {
+                    if (!prompt.value.trim() || loading.value) return;
+
+                    loading.value = true;
+                    error.value = '';
+                    result.value = '';
+                    duration.value = null;
+
+                    const endpoint = mode.value === 'code' ? '/api/chat/code' : '/api/chat/general';
+
+                    try {
+                        const response = await fetch(endpoint, {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json'
+                            },
+                            body: JSON.stringify({ prompt: prompt.value })
+                        });
+
+                        const data = await response.json();
+
+                        if (data.success) {
+                            result.value = data.result || '（无返回内容）';
+                            duration.value = data.duration;
+                        } else {
+                            error.value = data.error || '请求失败';
+                        }
+                    } catch (e) {
+                        error.value = '网络错误: ' + e.message;
+                    } finally {
+                        loading.value = false;
+                    }
+                };
+
+                const clearResult = () => {
+                    result.value = '';
+                    error.value = '';
+                    prompt.value = '';
+                    duration.value = null;
+                };
+
+                return {
+                    mode,
+                    prompt,
+                    result,
+                    loading,
+                    error,
+                    duration,
+                    renderedResult,
+                    submit,
+                    clearResult
+                };
+            }
+        });
+
+        // Register Element Plus icons
+        app.component('Code', {
+            template: '<svg viewBox="0 0 1024 1024" style="width:1em;height:1em;vertical-align:middle;fill:currentColor;overflow:hidden"><path d="M880 398.4L739.2 256l140.8-142.4c19.2-19.2 19.2-51.2 0-70.4-19.2-19.2-51.2-19.2-70.4 0l-160 160c-19.2 19.2-19.2 51.2 0 70.4l160 160c9.6 9.6 22.4 14.4 35.2 14.4s25.6-4.8 35.2-14.4c19.2-19.2 19.2-51.2 0-70.4zM625.6 739.2L464 577.6c-19.2-19.2-19.2-51.2 0-70.4 19.2-19.2 51.2-19.2 70.4 0l160 160c19.2 19.2 19.2 51.2 0 70.4-9.6 9.6-22.4 14.4-35.2 14.4s-25.6-4.8-35.2-14.4zM364.8 576l-96-96 96-96 96 96z"></path></svg>'
+        });
+        app.component('ChatDotRound', {
+            template: '<svg viewBox="0 0 1024 1024" style="width:1em;height:1em;vertical-align:middle;fill:currentColor;overflow:hidden"><path d="M884 185.6c0-44.8-32-81.6-73.6-81.6-41.6 0-73.6 36.8-73.6 81.6 0 20.8 8 40 22.4 54.4-6.4 27.2-28.8 89.6-36.8 112-2.4 6.4-4 12.8-4 19.2v32c0 30.4-24 54.4-54.4 54.4H422.4c-30.4 0-54.4-24-54.4-54.4v-32c0-6.4-1.6-12.8-4-19.2-8-22.4-30.4-84.8-36.8-112 14.4-14.4 22.4-33.6 22.4-54.4C349.6 222.4 316 185.6 275.2 185.6 233.6 185.6 200 222.4 200 267.2 200 302.4 225.6 332.8 262.4 336v64H208v32h54.4v224c0 36 28.8 64 64 64h435.2c36 0 64-28.8 64-64V432h54.4v-32H816V336c36.8-3.2 62.4-33.6 62.4-68.8 0-44.8-33.6-81.6-73.6-81.6-41.6 0-73.6 36.8-73.6 81.6 0 20.8 8 40 22.4 54.4-6.4 27.2-28.8 89.6-36.8 112-2.4 6.4-4 12.8-4 19.2v32c0 29.6-24 54.4-53.6 54.4H422.4c-29.6 0-54.4-24-54.4-54.4v-32c0-6.4-1.6-12.8-4-19.2-8-22.4-30.4-84.8-36.8-112 14.4-14.4 22.4-33.6 22.4-54.4z"></path></svg>'
+        });
+        app.component('WarningFilled', {
+            template: '<svg viewBox="0 0 1024 1024" style="width:1em;height:1em;vertical-align:middle;fill:currentColor;overflow:hidden"><path d="M512 80C282.624 80 96 266.624 96 496s186.624 416 416 416 416-186.624 416-416S741.376 80 512 80zm32 608v-32c0-8.832-7.168-16-16-16H496c-8.832 0-16 7.168-16 16v32c0 8.832 7.168 16 16 16h32c8.832 0 16-7.168 16-16zm-32-192c17.648 0 32-14.352 32-32s-14.352-32-32-32-32 14.352-32 32 14.352 32 32 32z"></path></svg>'
+        });
+        app.component('ChatLineSquare', {
+            template: '<svg viewBox="0 0 1024 1024" style="width:1em;height:1em;vertical-align:middle;fill:currentColor;overflow:hidden"><path d="M768 224H672v-64h96v64zm-192 0H480v-64h96v64zm-192 0H288v-64h96v64zm192-192H480v-64h96v64zm192-64v320H160V-32h320v64h64v64h-64v64z"></path></svg>'
+        });
+
+        app.use(ElementPlus);
+        app.mount('#app');
+    </script>
+</body>
+</html>

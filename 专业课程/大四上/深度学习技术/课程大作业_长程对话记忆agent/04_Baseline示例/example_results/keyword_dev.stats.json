@@ -1,0 +1,18 @@
+{
+  "method": "keyword",
+  "answerer": "extractive",
+  "memory_budget": 3000,
+  "retrieval_budget": 800,
+  "cases": [
+    {
+      "case_id": "CASE_D01",
+      "initial_memory_tokens": 2999,
+      "final_memory_tokens": 2997
+    },
+    {
+      "case_id": "CASE_D02",
+      "initial_memory_tokens": 3000,
+      "final_memory_tokens": 2997
+    }
+  ]
+}

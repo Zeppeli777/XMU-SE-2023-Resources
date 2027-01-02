@@ -1,0 +1,68 @@
+# MySQL 用 StatefulSet 部署（加分项）：稳定的网络标识 mysql-0.mysql + 独立 PVC
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+  namespace: messageboard
+  labels:
+    app: messageboard
+    tier: db
+spec:
+  clusterIP: None          # headless，供 StatefulSet 稳定域名解析
+  selector:
+    app: messageboard
+    tier: db
+  ports:
+    - port: 3306
+      name: mysql
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: mysql
+  namespace: messageboard
+spec:
+  serviceName: mysql
+  replicas: 1
+  selector:
+    matchLabels:
+      app: messageboard
+      tier: db
+  template:
+    metadata:
+      labels:
+        app: messageboard
+        tier: db
+    spec:
+      containers:
+        - name: mysql
+          image: mysql:8.0
+          imagePullPolicy: IfNotPresent
+          args: ["--default-authentication-plugin=mysql_native_password"]
+          env:
+            - name: MYSQL_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: db-secret
+                  key: DB_PASSWORD
+            - name: MYSQL_DATABASE
+              value: "messageboard"
+          ports:
+            - containerPort: 3306
+              name: mysql
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/mysql
+          readinessProbe:
+            exec:
+              command: ["mysqladmin", "ping", "-h", "127.0.0.1", "-pmbs3cret"]
+            initialDelaySeconds: 10
+            periodSeconds: 5
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests:
+            storage: 2Gi

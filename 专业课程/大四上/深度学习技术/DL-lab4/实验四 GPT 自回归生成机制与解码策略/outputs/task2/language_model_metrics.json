@@ -1,0 +1,43 @@
+{
+  "sentences": [
+    {
+      "text": "The weather is beautiful today and the sky is blue.",
+      "token_count": 11,
+      "token_ids": [
+        464,
+        6193,
+        318,
+        4950,
+        1909,
+        290,
+        262,
+        6766,
+        318,
+        4171,
+        13
+      ],
+      "loss": 4.198500633239746,
+      "perplexity": 66.58641815185547
+    },
+    {
+      "text": "A small robot found a red umbrella beside the river.",
+      "token_count": 11,
+      "token_ids": [
+        32,
+        1402,
+        9379,
+        1043,
+        257,
+        2266,
+        25510,
+        13970,
+        262,
+        7850,
+        13
+      ],
+      "loss": 5.998525619506836,
+      "perplexity": 402.83441162109375
+    }
+  ],
+  "elapsed_seconds": 0.2916419000030146
+}

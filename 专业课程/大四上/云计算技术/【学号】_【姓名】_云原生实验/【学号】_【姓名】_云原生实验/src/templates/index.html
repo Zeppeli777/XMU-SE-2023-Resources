@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云原生留言板</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 640px;
+         margin: 40px auto; padding: 0 16px; color: #222; }
+  h1 { border-bottom: 2px solid #2b6cb0; padding-bottom: 8px; }
+  .meta { color: #666; font-size: 14px; margin-bottom: 24px; }
+  .meta b { color: #2b6cb0; }
+  form { display: flex; gap: 8px; margin-bottom: 24px; }
+  input, button { padding: 8px 10px; font-size: 14px; border: 1px solid #ccc;
+                  border-radius: 4px; }
+  input[name=author] { width: 120px; }
+  input[name=content] { flex: 1; }
+  button { background: #2b6cb0; color: #fff; border: none; cursor: pointer; }
+  ul { list-style: none; padding: 0; }
+  li { padding: 10px 12px; border: 1px solid #e2e8f0; border-radius: 6px;
+       margin-bottom: 8px; background: #f8fafc; }
+  li .who { color: #2b6cb0; font-weight: 600; margin-right: 8px; }
+  li .when { color: #999; font-size: 12px; float: right; }
+</style>
+</head>
+<body>
+<h1>云原生留言板</h1>
+<div class="meta">
+  当前实例：<b id="instance">…</b> ｜ 部署层次：<b id="platform">…</b> ｜
+  存储驱动：<b id="driver">…</b> ｜ 欢迎语：<b id="greeting">…</b>
+</div>
+<form id="post">
+  <input name="author" placeholder="昵称" value="同学">
+  <input name="content" placeholder="写点什么…" required>
+  <button>留言</button>
+</form>
+<ul id="list"></ul>
+<script>
+const $ = id => document.getElementById(id);
+function pad(n){ return String(n).padStart(2, "0"); }
+async function refresh() {
+  const w = await (await fetch("/api/whoami")).json();
+  $("instance").textContent = w.instance;
+  $("platform").textContent = w.platform;
+  $("driver").textContent = w.driver;
+  $("greeting").textContent = w.greeting;
+  const data = await (await fetch("/api/messages")).json();
+  $("list").innerHTML = data.messages.map(m => {
+    const t = new Date(m.created_at + "Z");
+    const when = isNaN(t) ? m.created_at :
+      `${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())} ` +
+      `${pad(t.getHours())}:${pad(t.getMinutes())}`;
+    return `<li><span class="when">${when}</span>` +
+           `<span class="who">${m.author}</span>${m.content}</li>`;
+  }).join("");
+}
+document.getElementById("post").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = e.target;
+  await fetch("/api/messages", { method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({ author: f.author.value, content: f.content.value }) });
+  f.content.value = "";
+  refresh();
+});
+refresh();
+</script>
+</body>
+</html>

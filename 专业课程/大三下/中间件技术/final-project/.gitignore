@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dashboard/dist/
+dashboard/.vite/
+
+# Go build output
+backend/*.exe
+backend/*.test
+backend/coverage.out
+
+# Runtime data
+backend/data/
+backend/tmp/
+backend/*.snapshot.json
+backend/snapshot.json
+backend/configs/llm.local.json
+backend/tests/runtime/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.gocache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# output
+outputs/
+.workflow-runtime/

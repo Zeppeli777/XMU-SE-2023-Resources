@@ -1,0 +1,28 @@
+{
+  "prefix": "The scientist opened the door",
+  "suffix": " and walked outside.",
+  "prefix_ids": [
+    464,
+    11444,
+    4721,
+    262,
+    3420
+  ],
+  "full_prefix_ids": [
+    464,
+    11444,
+    4721,
+    262,
+    3420
+  ],
+  "ids_equal": true,
+  "comparison_position": 4,
+  "comparison_shape": [
+    1,
+    50257
+  ],
+  "dtype": "torch.float32",
+  "max_abs_diff": 3.4332275390625e-05,
+  "all_prefix_max_abs_diff": 3.814697265625e-05,
+  "elapsed_seconds": 0.19282789999851957
+}

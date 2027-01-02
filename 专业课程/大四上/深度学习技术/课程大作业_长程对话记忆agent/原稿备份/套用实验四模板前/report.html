@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="【姓名】">
+<title>长程对话记忆实验：按会话分配存储空间</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#1c2e40;--navy:#122e46;--muted:#526779;--teal:#076664;--pale:#edf6f5;--rule:#cfdddf;--warm:#93441e}
+body{font-family:"Microsoft YaHei","Microsoft YaHei UI",sans-serif;color:var(--ink);font-size:10.65pt;line-height:1.77;margin:0;font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{position:relative;width:210mm;height:296.8mm;margin:0 auto;padding:13.5mm 17mm 14mm;background:#fff;break-after:page}
+.sheet:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;font-size:9pt;color:var(--muted);line-height:1.5}
+header{border-bottom:1px solid var(--rule);padding-bottom:7px;margin-bottom:20px}
+header b{color:var(--teal)}
+footer{position:absolute;bottom:12mm;left:17mm;right:17mm;padding-top:7px;border-top:1px solid var(--rule);font-size:8.6pt}
+h1,h2,h3,h4,p,figure,blockquote{margin:0}
+h1,h2,h3,h4,strong{color:var(--navy)}
+h1{font-size:20pt;line-height:1.4;margin:0 0 12px;letter-spacing:.3px}
+h2{font-size:15.2pt;line-height:1.5;border-bottom:1px solid var(--rule);padding-bottom:6px;color:var(--teal);margin:0 0 12px}
+h3{font-size:12.4pt;line-height:1.5;margin:20px 0 6px}
+h4{font-size:10.6pt;line-height:1.6;margin-bottom:6px}
+p{margin:0 0 9px;text-align:justify;line-break:strict}
+em{font-style:italic}
+code,.eng{font-family:Consolas,"Microsoft YaHei",monospace;font-size:.93em;color:var(--navy);white-space:nowrap}
+.lead{font-size:11.1pt;line-height:1.78;background:#f3f8f8;border-left:3px solid var(--teal);padding:11px 15px;margin:0 0 21px}
+.example{border-block:1px solid var(--rule);padding:13px 14px 15px;margin:15px 0 16px;background:#f7f9fa}
+.example h4{font-size:9.5pt;color:var(--teal);display:flex;justify-content:space-between;margin:0 0 5px}
+.example p{font:10.35pt/1.57 "Segoe UI",Arial,sans-serif;text-align:left;margin:3px 0}
+.example label{font: bold 9.5pt "Microsoft YaHei";display:inline-block;width:43px;color:var(--muted)}
+.example p span{display:block;text-wrap:balance}.example p i{font-style:normal;white-space:nowrap}
+.example p{display:grid;grid-template-columns:47px auto;align-items:baseline}
+.dim{color:var(--muted);font-weight:400}
+small,.note,figcaption,.sources{font-size:9.15pt;color:var(--muted);line-height:1.65}
+.note,figcaption{margin:6px 0 10px}
+figure{margin:14px 0 15px;break-inside:avoid}
+table{border-collapse:collapse;width:100%;font-size:10pt;line-height:1.5;text-align:right;border-block:1px solid var(--teal);font-variant-numeric:tabular-nums}
+td,th{padding:7px 8px;white-space:nowrap}
+th{color:var(--teal);background:var(--pale);font-size:9.55pt}
+td{font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+td:first-child,th:first-child{text-align:left}
+td:first-child{font-family:"Microsoft YaHei",sans-serif}
+tr+tr td{border-top:1px solid #dce5e8}
+tr.mainrow td{color:var(--navy);font-weight:bold;background:#f4f8fa}
+caption{text-align:left;color:var(--navy);font-size:10.65pt;font-weight:bold;margin-bottom:7px}
+.mid{margin-top:16px}
+.intext{color:var(--teal);font-weight:700}
+.dense th,.dense td{padding:6px 6px}
+.duo{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;align-items:start}
+.duo table{font-size:9.9pt}
+.duo th{font-size:9.25pt}
+.duo td,.duo th{padding:6px 6px}
+.duo caption{font-size:10.2pt}
+.duo tr:last-child td{border-top:1px solid #aebfc6;color:var(--navy);font-weight:700}
+.duo+figcaption{margin-top:8px}
+.sheet:nth-child(2) p,.sheet:nth-child(3) p{line-height:1.71}
+.sheet:nth-child(3) h3,.sheet:nth-child(2) h3{margin-top:16px}
+.case{margin-top:20px;border-top:1px solid var(--rule);padding-top:10px}
+.case h3{display:flex;gap:12px;align-items:baseline;line-height:1.5;font-size:11.7pt;margin:0 0 5px}
+.case h3 b{color:var(--teal);font-size:10.15pt}
+.case.fail h3 b{color:var(--warm)}
+.case h3 span{margin-left:auto;font:10pt Consolas;color:var(--muted)}
+.case p{margin-bottom:7px}
+.case .trace{font-size:9.15pt;line-height:1.55;color:var(--muted)}
+.trace strong{color:var(--teal)}
+.fail .trace strong{color:var(--warm)}
+.sources{border-top:1px solid var(--rule);margin-top:19px;padding-top:11px}
+.sources p{margin:0 0 3px;text-align:left}
+@media screen{body{background:#e9eef2}.sheet{margin:18px auto;box-shadow:0 4px 14px #162e4626}}
+</style>
+</head>
+<body>
+<section class="sheet">
+<header><b>深度学习课程大作业</b><span>【姓名】　【学号】</span></header>
+<main>
+<h1>长程对话记忆实验</h1>
+<p class="lead">开发集的两段对话各有 19 次会话。读完最后 6 次，3000 Token 的滑动窗口里就找不到前 13 次的发言了。更新后有 8 道题恰好只考这些内容。我给每次会话分配一定的存储空间，看看这样能留下多少早期信息。</p>
+
+<h2>一、记忆的写入和检索</h2>
+<h3>从一次发言中选出一两句话</h3>
+<p>我把每次发言拆成句子，去掉开头的寒暄，跳过问句和实词太少的句子。实词数量、疑似专名、第一人称、事件动词、时间词、数字和引号都会影响得分，常见的客套话会扣分。低于 3 分的句子直接跳过，其余按得分选出前两句，再按原顺序保存。</p>
+
+<figure class="example">
+<h4>从原话到记忆 <span class="dim">CASE_D01-S13-T003　初始检查点　32 Token</span></h4>
+<p><label>原话</label><span>Thanks, Mel! Exciting but kinda nerve-wracking. Parenting's such a big responsibility. And yup, I do- Oscar, my guinea pig. He's been great. How are your pets?</span></p>
+<p><label>记忆</label><span>Caroline: Parenting's such a big responsibility. And yup, I do- Oscar, my guinea pig. <i>[2023-08-23]</i></span></p>
+</figure>
+
+<p>问到宠物时，这条记忆能提供名字和种类，前面那句育儿感慨却占了额外空间。我保留原句和 <code>turn_id</code>，方便回查。每条还记录说话人、发言顺序和会话日期，以便推算 “this month” 一类的相对时间。</p>
+
+<h3>会话配额怎么分</h3>
+<p>每次会话结束后，我将新旧条目按“得分 ÷（Token 数 + 16）”降序排列。有两句话时，高分句计全分，低分句只计 35%。分母加 16 可以减小短句在排序中的优势。同一次会话中，若同一人两条发言的实词集合相似度（Jaccard）达到 0.82，只留排名靠前的一条。</p>
+<p>我把预算平分给仍有候选条目的各次会话，向下取整。以开发集为例，3000 个 Token 分给 19 次会话，每次先分到 157 个。每次会话先按排名存入整条记忆，余量再按总排名分配。删掉的条目无法恢复。</p>
+
+<h3>检索与回答</h3>
+<p>系统先读初始会话并回答第一批问题，再更新同一份记忆，回答第二批问题。课程检索器按问题实词的覆盖率和重合数排序，同分时优先取较新的条目，每题最多取 800 个 Token。模型只看到问题和取回的片段，依据不足时按提示拒答。</p>
+</main>
+<footer><span>长程对话记忆实验</span><span>1 / 4</span></footer>
+</section>
+<section class="sheet">
+<header><b>深度学习课程大作业</b><span>【姓名】　【学号】</span></header>
+<main>
+<h2>二、实验结果</h2>
+<p>开发集和评测集各有 40 道题。四组实验都用本地 Qwen2.5 7B，提示词和解码参数固定。用 <code>cl100k_base</code> 统计长度时计入每条末尾的换行。预测完成后再用参考答案评分。</p>
+
+<figure>
+<table class="dense">
+<caption>表 1　四组实验的得分和实际用量</caption>
+<thead><tr><th>配置（Token）</th><th>答案得分</th><th>精确率</th><th>召回率</th><th>证据 F1</th><th>平均记忆</th><th>平均检索</th></tr></thead>
+<tbody>
+<tr><td>开发　滑窗 3000</td><td>0.1662</td><td>0.0101</td><td>0.2222</td><td>0.0192</td><td>2971.25</td><td>797.20</td></tr>
+<tr class="mainrow"><td>开发　配额 3000</td><td>0.3409</td><td>0.0221</td><td>0.4306</td><td>0.0418</td><td>2994.50</td><td>795.75</td></tr>
+<tr><td>开发　配额 1500</td><td>0.2272</td><td>0.0170</td><td>0.3056</td><td>0.0320</td><td>1496.75</td><td>794.60</td></tr>
+<tr><td>评测　配额 3000</td><td>0.3172</td><td>0.0242</td><td>0.4120</td><td>0.0451</td><td>2997.50</td><td>795.05</td></tr>
+</tbody></table>
+<figcaption>精确率、召回率和 F1 都按 36 道可答题的证据逐题计算后取平均。记忆长度取两段对话更新前后共 4 个检查点的平均值，检索长度取 40 题的平均值，单位均为 Token。</figcaption>
+</figure>
+
+<p>预算同为 3000 Token，采用会话配额后，开发集答案得分从 0.1662 升至 0.3409，证据召回率从 0.2222 升至 0.4306。我用这组配置在评测集上运行了一次，答案得分为 0.3172。</p>
+
+<p>开发集 3000 Token 配额组的<strong>证据 F1 只有 0.0418</strong>。我逐条检查了 36 道可答题取回的 870 条发言，其中 626 条与问题重合的实词只有人名。框架把 870 条全算作预测证据，实际只有 19 条与当题标注相符。</p>
+
+<figure class="mid">
+<table>
+<caption>表 2　分题型得分</caption>
+<thead><tr><th>题型（题数）</th><th>开发 · 滑窗 3000</th><th>开发 · 配额 3000</th><th>开发 · 配额 1500</th><th>评测 · 配额 3000</th></tr></thead>
+<tbody>
+<tr><td>单会话事实（18）</td><td>0.168 / 0.022</td><td>0.305 / 0.026</td><td>0.120 / 0.008</td><td>0.335 / 0.028</td></tr>
+<tr><td>多会话整合（10）</td><td>0.062 / 0.008</td><td>0.131 / 0.055</td><td>0.110 / 0.060</td><td>0.150 / 0.069</td></tr>
+<tr><td>时间推理（8）</td><td>0.000 / 0.026</td><td>0.354 / 0.061</td><td>0.229 / 0.051</td><td>0.146 / 0.053</td></tr>
+<tr><td>无法确定（4）</td><td>0.750 / —</td><td>1.000 / —</td><td>1.000 / —</td><td>1.000 / —</td></tr>
+</tbody></table>
+<figcaption>每格为“答案得分 / 证据 F1”。单会话题和时间题按词级 F1 评分，多会话题按逗号拆分答案后逐项匹配。无法确定题只检查是否拒答。</figcaption>
+</figure>
+
+<h3>记忆减半后，单会话题得分降幅最大</h3>
+<p>18 道单会话题中，取回标注发言的题数从 6 道减到 2 道。问 Caroline 养了什么宠物时，3000 Token 组能找到第 1 页的原句，1500 Token 组已删去这条记忆，模型拒答。</p>
+<p>两种容量下，模型都正确拒答了 4 道无法确定题。预算减半后，36 道有答案的题中，模型拒答的题数却从 18 道增加到 27 道。</p>
+</main>
+<footer><span>长程对话记忆实验</span><span>2 / 4</span></footer>
+</section>
+<section class="sheet">
+<header><b>深度学习课程大作业</b><span>【姓名】　【学号】</span></header>
+<main>
+<h2>三、对话更新后，早期信息还剩多少？</h2>
+
+<p>开发集的 3000 Token 配额组最初为两段对话存了 88 条和 91 条记忆。各新增 6 次会话后，旧记忆分别留下 61 条和 60 条。预算减半后，两段各留下 28 条。</p>
+
+<figure>
+<table>
+<caption>表 3　更新后 20 道可答题的平均答案得分</caption>
+<thead><tr><th>配置（Token）</th><th>仅初始会话（8 题）</th><th>仅新增会话（8 题）</th><th>跨阶段（4 题）</th></tr></thead>
+<tbody>
+<tr><td>开发　滑窗 3000</td><td>0.018</td><td>0.178</td><td>0.000</td></tr>
+<tr class="mainrow"><td>开发　配额 3000</td><td>0.419</td><td>0.202</td><td>0.167</td></tr>
+<tr><td>开发　配额 1500</td><td>0.143</td><td>0.156</td><td>0.000</td></tr>
+<tr><td>评测　配额 3000</td><td>0.083</td><td>0.472</td><td>0.067</td></tr>
+</tbody></table>
+<figcaption>按参考证据所属阶段分组，另有 16 道初始题和 4 道无法确定题未列入。</figcaption>
+</figure>
+
+<p>滑窗在开发集 8 道早期事实题上全部拒答，均分却有 0.018。唯一得分来自 <code>CASE_D01-Q09</code>。拒答句和参考答案里都有 <code>from</code>，仅凭这个词就得了 0.143 分。改用 3000 Token 的会话配额后，3 道题取回了标注发言，且全部答对。</p>
+
+<p>评测集两段对话分别有 25 和 29 次会话。8 道早期事实题同样有 3 道取回标注，均分却只有 0.083。两组的题目不同，无法把分差单独归因于对话长度。</p>
+
+<h3>对照标注发言和实际回答</h3>
+<p>下面两表统计开发集 3000 Token 配额组的 36 道可答题。</p>
+<figure>
+<div class="duo">
+<table>
+<caption>表 4　按题型统计标注发言（条）</caption>
+<thead><tr><th>题型</th><th>标注</th><th>保留</th><th>取回</th></tr></thead>
+<tbody>
+<tr><td>单会话事实</td><td>20</td><td>6</td><td>6</td></tr>
+<tr><td>多会话整合</td><td>22</td><td>14</td><td>7</td></tr>
+<tr><td>时间推理</td><td>8</td><td>6</td><td>6</td></tr>
+<tr><td>合计</td><td>50</td><td>26</td><td>19</td></tr>
+</tbody></table>
+<table>
+<caption>表 5　标注发言与答案得分（题）</caption>
+<thead><tr><th>标注发言</th><th>零分</th><th>部分分</th><th>满分</th></tr></thead>
+<tbody>
+<tr><td>一条也没留下</td><td>12</td><td>3</td><td>1</td></tr>
+<tr><td>有保留，未取回</td><td>3</td><td>1</td><td>0</td></tr>
+<tr><td>至少取回一条</td><td>5</td><td>7</td><td>4</td></tr>
+<tr><td>合计</td><td>20</td><td>11</td><td>5</td></tr>
+</tbody></table>
+</div>
+<figcaption>左表逐题累加 ID 数，同一道题可以有多条标注。右表每题只计一次。保留了 ID，也可能已经删去了发言中的关键句。</figcaption>
+</figure>
+
+<p>7 条漏检的标注发言都出自多会话题。<code>CASE_D01-Q07</code> 问 Caroline 的职业打算，两条标注都没取回，但排名第二的发言提到她在考虑心理咨询工作。模型仍然拒答。</p>
+<p><code>CASE_D02-Q15</code> 问 Jon 对舞蹈室开业的感受。标注发言没留下，模型却答对了 “Excited”。只看 ID 无法判断它是从别处推断出了答案，还是碰巧猜对。</p>
+</main>
+<footer><span>长程对话记忆实验</span><span>3 / 4</span></footer>
+</section>
+<section class="sheet">
+<header><b>深度学习课程大作业</b><span>【姓名】　【学号】</span></header>
+<main>
+<h2>四、开发集的四个例子</h2>
+<p>以下均为 3000 Token 配额组的结果，发言编号省略对话前缀。</p>
+
+<div class="case">
+<h3><b>答对</b>Caroline 打算什么时候参加跨性别者会议？<span>CASE_D01-Q05</span></h3>
+<p>排在首位的 <code>S05-T013</code> 记录了 Caroline 的原话 “I'm going to a transgender conference this month.” 发言日期是 2023 年 7 月 3 日，模型据此答出 <strong>July 2023</strong>。</p>
+<div class="trace">初始检查点　记忆 3000 Token　检索 794 Token　<strong>得分 1.00</strong></div>
+</div>
+
+<div class="case">
+<h3><b>答对</b>Gina 的团队靠哪部舞蹈作品拿了第一名？<span>CASE_D02-Q09</span></h3>
+<p>第一次会话中，Gina 在 <code>S01-T017</code> 说团队获奖，隔了一轮才在 <code>S01-T019</code> 说出作品名。两条发言一直保留到最后，检索时排在前两位，模型答出 <strong>Finding Freedom</strong>。</p>
+<p>预算减半后，作品名排到了第一，但获奖那句已被删掉，模型拒答。</p>
+<div class="trace">最终检查点　记忆 2999 Token　检索 800 Token　<strong>得分 1.00</strong></div>
+</div>
+
+<div class="case fail">
+<h3><b>记忆构建出错</b>Melanie 的孩子喜欢什么？<span>CASE_D01-Q12</span></h3>
+<p>参考答案是恐龙和大自然。<code>S06-T006</code> 中提到孩子们为恐龙展兴奋的那句只得 1.05 分，<code>S04-T008</code> 中的 “The 2 younger kids love nature.” 得了 2.90 分，都没达到 3 分的门槛。</p>
+<p>初始记忆里还有 <code>S04-T008</code>，但只留下了露营、徒步和家庭团聚的感受。更新后两条标注都没留下，检索首条说的是一起画画，模型拒答。</p>
+<div class="trace">最终检查点　记忆 2990 Token　检索 784 Token　<strong>得分 0.00</strong></div>
+</div>
+
+<div class="case fail">
+<h3><b>日期推算出错</b>Gina 哪天和朋友一起上舞蹈课？<span>CASE_D02-Q16</span></h3>
+<p>排名第一的 <code>S19-T006</code> 保留了 “Last Friday” 和发言日期 2023 年 7 月 23 日。那天是周日，前一个周五是 7 月 21 日。模型答成 <strong>Last Friday, 2023-07-23</strong>，把发言日期当成了上课日期。</p>
+<div class="trace">最终检查点　记忆 2999 Token　检索 798 Token　<strong>得分 0.25</strong></div>
+</div>
+
+<h3>下一步实验</h3>
+<p>我想保留同一份记忆，只降低检索时人名的权重，看看能找回几条漏检的发言，原来答对的题会不会丢分。时间题则可以固定检索结果，去掉发言日期再答一次，单独检验日期标注的作用。</p>
+
+<div class="sources"><p>数据来自课程改编的 LoCoMo（Maharana 等，ACL 2024）。运行环境、模型参数和复现命令见 README.md。四例的完整检索记录见 <code>results/memory_retrieval_examples.jsonl</code>。</p></div>
+</main>
+<footer><span>长程对话记忆实验</span><span>4 / 4</span></footer>
+</section>
+</body>
+</html>

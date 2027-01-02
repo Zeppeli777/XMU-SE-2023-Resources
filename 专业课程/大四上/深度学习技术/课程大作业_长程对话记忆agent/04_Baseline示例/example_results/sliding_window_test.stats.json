@@ -1,0 +1,18 @@
+{
+  "method": "sliding_window",
+  "answerer": "extractive",
+  "memory_budget": 3000,
+  "retrieval_budget": 800,
+  "cases": [
+    {
+      "case_id": "CASE_T02",
+      "initial_memory_tokens": 2991,
+      "final_memory_tokens": 2979
+    },
+    {
+      "case_id": "CASE_T01",
+      "initial_memory_tokens": 2975,
+      "final_memory_tokens": 2993
+    }
+  ]
+}

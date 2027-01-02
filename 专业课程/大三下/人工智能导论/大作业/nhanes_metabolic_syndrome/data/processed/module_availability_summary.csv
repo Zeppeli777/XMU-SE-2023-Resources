@@ -1,0 +1,10 @@
+﻿module,status,present
+demographics,required,
+body_measures,required,
+blood_pressure,required,
+triglycerides,required,
+hdl,required,
+glucose,required,
+smoking,optional,yes
+alcohol,optional,yes
+physical_activity,optional,yes

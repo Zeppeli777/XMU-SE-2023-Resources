@@ -1,0 +1,6 @@
+{
+  "provider": "moonshot",
+  "baseUrl": "https://api.moonshot.ai/v1",
+  "apiKey": "replace-with-your-api-key",
+  "model": "moonshot-v1-8k"
+}

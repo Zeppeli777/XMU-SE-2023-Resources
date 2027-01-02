@@ -1,0 +1,4 @@
+﻿model,accuracy,precision,recall,f1,auc,experiment_id,experiment_label,n_features,feature_list
+Logistic Regression,0.7137367915465899,0.5951859956236324,0.7064935064935065,0.6460807600950119,0.7906319290465632,primary_screening,Stage 1 Primary Screening,8,"age, sex, race_ethnicity, education, income_ratio, weight_kg, height_cm, bmi"
+Random Forest,0.7195004803073968,0.6059225512528473,0.6909090909090909,0.6456310679611651,0.7910872663921444,primary_screening,Stage 1 Primary Screening,8,"age, sex, race_ethnicity, education, income_ratio, weight_kg, height_cm, bmi"
+XGBoost,0.7060518731988472,0.5875831485587583,0.6883116883116883,0.6339712918660287,0.774022014570795,primary_screening,Stage 1 Primary Screening,8,"age, sex, race_ethnicity, education, income_ratio, weight_kg, height_cm, bmi"

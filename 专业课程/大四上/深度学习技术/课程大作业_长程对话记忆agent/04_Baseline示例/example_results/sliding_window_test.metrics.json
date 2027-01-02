@@ -1,0 +1,406 @@
+{
+  "overall": {
+    "count": 40,
+    "answer_score": 0.03108348416019352,
+    "normalized_exact_match": 0.0,
+    "evidence_precision": 0.007053221425202102,
+    "evidence_recall": 0.1527777777777778,
+    "evidence_f1": 0.013436853002070395
+  },
+  "by_capability": {
+    "multi_session": {
+      "count": 10,
+      "answer_score": 0.02295518207282913,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.004347826086956522,
+      "evidence_recall": 0.05,
+      "evidence_f1": 0.008
+    },
+    "single_session": {
+      "count": 18,
+      "answer_score": 0.056321530315524976,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.00916573138795361,
+      "evidence_recall": 0.2222222222222222,
+      "evidence_f1": 0.017598343685300208
+    },
+    "temporal": {
+      "count": 8,
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.005681818181818182,
+      "evidence_recall": 0.125,
+      "evidence_f1": 0.010869565217391306
+    },
+    "unanswerable": {
+      "count": 4,
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": null,
+      "evidence_recall": null,
+      "evidence_f1": null
+    }
+  },
+  "per_question": [
+    {
+      "question_id": "CASE_T02-Q01",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q02",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q03",
+      "capability": "single_session",
+      "answer_score": 0.11111111111111112,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q04",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q05",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q06",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q07",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q08",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q09",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q10",
+      "capability": "single_session",
+      "answer_score": 0.048780487804878044,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q11",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q12",
+      "capability": "multi_session",
+      "answer_score": 0.02857142857142857,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q13",
+      "capability": "single_session",
+      "answer_score": 0.33333333333333337,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.037037037037037035,
+      "evidence_recall": 1.0,
+      "evidence_f1": 0.07142857142857142
+    },
+    {
+      "question_id": "CASE_T02-Q14",
+      "capability": "single_session",
+      "answer_score": 0.052631578947368425,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.037037037037037035,
+      "evidence_recall": 1.0,
+      "evidence_f1": 0.07142857142857142
+    },
+    {
+      "question_id": "CASE_T02-Q15",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q16",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q17",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q18",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T02-Q19",
+      "capability": "unanswerable",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": null,
+      "evidence_recall": null,
+      "evidence_f1": null
+    },
+    {
+      "question_id": "CASE_T02-Q20",
+      "capability": "unanswerable",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": null,
+      "evidence_recall": null,
+      "evidence_f1": null
+    },
+    {
+      "question_id": "CASE_T01-Q01",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q02",
+      "capability": "single_session",
+      "answer_score": 0.07999999999999999,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q03",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q04",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q05",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q06",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q07",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q08",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q09",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q10",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q11",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q12",
+      "capability": "multi_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q13",
+      "capability": "single_session",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q14",
+      "capability": "single_session",
+      "answer_score": 0.25,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.045454545454545456,
+      "evidence_recall": 1.0,
+      "evidence_f1": 0.08695652173913045
+    },
+    {
+      "question_id": "CASE_T01-Q15",
+      "capability": "single_session",
+      "answer_score": 0.13793103448275862,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.045454545454545456,
+      "evidence_recall": 1.0,
+      "evidence_f1": 0.08695652173913045
+    },
+    {
+      "question_id": "CASE_T01-Q16",
+      "capability": "temporal",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.045454545454545456,
+      "evidence_recall": 1.0,
+      "evidence_f1": 0.08695652173913045
+    },
+    {
+      "question_id": "CASE_T01-Q17",
+      "capability": "multi_session",
+      "answer_score": 0.11764705882352941,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.043478260869565216,
+      "evidence_recall": 0.5,
+      "evidence_f1": 0.08
+    },
+    {
+      "question_id": "CASE_T01-Q18",
+      "capability": "multi_session",
+      "answer_score": 0.08333333333333333,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": 0.0,
+      "evidence_recall": 0.0,
+      "evidence_f1": 0.0
+    },
+    {
+      "question_id": "CASE_T01-Q19",
+      "capability": "unanswerable",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": null,
+      "evidence_recall": null,
+      "evidence_f1": null
+    },
+    {
+      "question_id": "CASE_T01-Q20",
+      "capability": "unanswerable",
+      "answer_score": 0.0,
+      "normalized_exact_match": 0.0,
+      "evidence_precision": null,
+      "evidence_recall": null,
+      "evidence_f1": null
+    }
+  ]
+}

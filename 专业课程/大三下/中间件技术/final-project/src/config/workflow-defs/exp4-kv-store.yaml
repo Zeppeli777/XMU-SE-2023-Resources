@@ -1,0 +1,105 @@
+# ============================================================================
+# 实验四：实现简单 KV 存储 — 工作流定义
+# ============================================================================
+# 这是"课程作业自动化"应用实例的一个工作流定义
+# 体现了中间件的平台化特性：上层业务只是声明式 DAG，编排逻辑在中间件层
+
+id: exp4-kv-store
+name: "实验四：实现简单 KV 存储"
+description: "自动完成中间件课程实验四：从获取要求到提交作业的全流程"
+config:
+  maxRetries: 3
+  timeout: 3600000
+  approvalTimeout: 600000
+  maxConcurrency: 2
+
+nodes:
+  # [1] 信息检索：从课程网站获取实验要求
+  - id: search
+    type: agent
+    agentCapability: search
+    description: "从课程网站获取实验四要求"
+
+  # [2] 风格分析：检索历史作业风格
+  - id: style
+    type: agent
+    agentCapability: style
+    description: "从知识库检索用户历史风格"
+
+  # [3] 要求解析：拆解子任务 + 匹配模板
+  - id: analyze
+    type: agent
+    agentCapability: analyze
+    description: "解析实验要求，拆解子任务，匹配最佳模板"
+    inputMapping:
+      requirement: "search.requirement"
+      styleFingerprint: "style.fingerprint"
+
+  # [4] 代码生成：按风格指纹生成 KV 存储代码
+  - id: codegen
+    type: agent
+    agentCapability: codegen
+    description: "按用户风格生成 KV 存储代码"
+
+  # [5] 沙箱执行：编译运行，获取测试结果
+  - id: execute
+    type: agent
+    agentCapability: executor
+    description: "在沙箱中编译运行代码，获取测试结果"
+    inputMapping:
+      codeFiles: "codegen.files"
+
+  # [6] 报告生成：按模板 + 风格生成实验报告
+  - id: report
+    type: agent
+    agentCapability: report
+    description: "按报告模板和用户风格生成实验报告"
+
+  # [7] 🛑 人工审批：审阅报告，确认提交
+  - id: approve
+    type: approval
+    description: "确认报告内容并决定是否提交"
+    approvalConfig:
+      message: "实验四报告已生成，请审阅后确认提交"
+      actions:
+        - approve
+        - modify
+        - reject
+      timeout: 600
+      timeoutAction: reject
+
+  # [8] 提交作业：对接课程平台
+  - id: submit
+    type: agent
+    agentCapability: submit
+    description: "提交到课程平台 (Canvas)"
+
+# DAG 边定义（依赖关系）
+edges:
+  # search + style → analyze（两者并行，都完成后 analyze 才能开始）
+  - from: search
+    to: analyze
+  - from: style
+    to: analyze
+
+  # analyze → codegen
+  - from: analyze
+    to: codegen
+
+  # codegen → execute
+  - from: codegen
+    to: execute
+
+  # execute + style → report
+  - from: execute
+    to: report
+  - from: style
+    to: report
+
+  # report → approve
+  - from: report
+    to: approve
+
+  # approve → submit
+  - from: approve
+    to: submit

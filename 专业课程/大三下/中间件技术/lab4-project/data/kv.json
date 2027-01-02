@@ -1,0 +1,15 @@
+{
+  "savedAt": 1780829303993,
+  "items": {
+    "kvkvkv": {
+      "value": "vkvk 2005ddd"
+    },
+    "session": {
+      "value": "token123",
+      "expiresAt": 6781148192495
+    },
+    "workflow-demo": {
+      "value": "ready"
+    }
+  }
+}

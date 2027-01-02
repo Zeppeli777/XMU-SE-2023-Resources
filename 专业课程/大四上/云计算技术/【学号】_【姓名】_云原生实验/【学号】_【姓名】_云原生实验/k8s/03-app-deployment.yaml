@@ -1,0 +1,59 @@
+# 留言板应用：2 副本 Deployment，配置全部来自 ConfigMap/Secret
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: messageboard
+  namespace: messageboard
+  labels:
+    app: messageboard
+    tier: web
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: messageboard
+      tier: web
+  template:
+    metadata:
+      labels:
+        app: messageboard
+        tier: web
+    spec:
+      containers:
+        - name: web
+          image: messageboard:1.0
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: PLATFORM
+              value: "kubernetes"
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+          envFrom:
+            - configMapRef:
+                name: app-config
+            - secretRef:
+                name: db-secret
+          ports:
+            - containerPort: 5000
+              name: http
+          readinessProbe:
+            httpGet:
+              path: /api/healthz
+              port: 5000
+            initialDelaySeconds: 5
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /api/healthz
+              port: 5000
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi

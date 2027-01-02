@@ -1,0 +1,21 @@
+name: "exp6-cross-lab-demo"
+nodes:
+  - id: discover
+    type: task
+    action: discover_kv
+  - id: set_value
+    type: task
+    action: kv_set
+    key: workflow-demo
+    value: ready
+  - id: verify_value
+    type: task
+    action: kv_get
+    key: workflow-demo
+    expect: ready
+  - id: summarize
+    type: task
+    action: summarize
+  - id: approve
+    type: approval
+    message: "请确认工作流执行摘要后决定是否通过"

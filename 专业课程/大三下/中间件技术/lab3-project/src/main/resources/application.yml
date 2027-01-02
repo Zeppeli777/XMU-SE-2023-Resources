@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: minimax-assistant
+
+minimax:
+  api-key: YOUR_API_KEY
+  group-id: YOUR_GROUP_ID_HERE
+  base-url: https://api.minimax.chat/v1/text/chatcompletion_v2
+  model: minimax-M2.7
+  connect-timeout: 30000
+  read-timeout: 60000

@@ -1,0 +1,12 @@
+{
+  "case_id": "CASE_T02",
+  "split": "test",
+  "language": "English",
+  "speaker_names": [
+    "Joanna",
+    "Nate"
+  ],
+  "initial_session_count": 20,
+  "update_session_count": 9,
+  "images": "Original image attachments and captions are omitted; no selected question requires them."
+}

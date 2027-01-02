@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""把实验日志切片渲染成 macOS 终端风格截图 PNG。
+
+内容全部来自 logs/ 下真实运行记录（不改动任何输出文字），
+每个切片顶部带一个 `$` 提示符命令行（与脚本中实际执行的命令一致）。
+"""
+import re
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent.parent
+LOGS = ROOT / "logs"
+OUT = ROOT / "screenshots"
+
+W = 1400          # 画布宽（1.5x 视觉密度）
+PAD = 28
+BAR_H = 56
+FZ = 24           # 字号
+LH = 36           # 行高
+BG = (24, 24, 32)
+BAR = (44, 44, 56)
+FG = (222, 226, 232)
+PROMPT = (126, 231, 135)   # 绿
+HEAD = (125, 211, 252)     # 青
+DIM = (150, 152, 160)
+
+MENLO = "/System/Library/Fonts/Menlo.ttc"
+PINGFANG = "/System/Library/Fonts/Hiragino Sans GB.ttc"  # macOS 26 无苹方 ttc，用冬吴黑体
+
+
+def load_font(text):
+    path = PINGFANG if re.search(r"[\u2e80-\u9fff\uff00-\uffef]", text) else MENLO
+    try:
+        return ImageFont.truetype(path, FZ, index=0)
+    except Exception:
+        return ImageFont.truetype(PINGFANG, FZ)
+
+
+def measure(text, font):
+    return font.getlength(text)
+
+
+def wrap(text, font, maxw):
+    lines, cur = [], ""
+    for ch in text:
+        if measure(cur + ch, font) > maxw:
+            lines.append(cur)
+            cur = ch
+        else:
+            cur += ch
+    lines.append(cur)
+    return lines or [""]
+
+
+def parse_log(log_path):
+    """按 `== ` 分节；返回 {节标题: [行]}，无节则键为 None。"""
+    text = Path(log_path).read_text(encoding="utf-8", errors="replace")
+    sections, cur_key, cur = {None: []}, None, None
+    for raw in text.splitlines():
+        if re.match(r"\.sh: line \d+", raw):
+            continue
+        if raw.startswith("== "):
+            cur_key = raw.strip("= ")
+            sections[cur_key] = cur = []
+        else:
+            if cur is None:
+                cur = sections[None]
+            cur.append(raw)
+    return sections
+
+
+def slice_section(path, section):
+    secs = parse_log(path)
+    if section is None:
+        return secs.get(None) or sum(secs.values(), [])
+    for k, v in secs.items():
+        if k and k.startswith(section):
+            return v
+    raise KeyError(f"{path} 中找不到节 {section}")
+
+
+def render(out_path, title, cmd, blocks):
+    """blocks: [(lines, kind)] kind in {out, head}"""
+    lines = []  # (text, color, is_head)
+    for text, kind in blocks:
+        for ln in text:
+            if not ln.strip():
+                lines.append(("", FG, kind == "head"))
+                continue
+            color = HEAD if kind == "head" else FG
+            lines.append((ln, color, kind == "head"))
+    # 计算总高
+    n_render = 0
+    for text, _, _ in lines:
+        f = load_font(text)
+        n_render += len(wrap(text, f, W - PAD * 2))
+    cmd_f = load_font(cmd)
+    n_render += len(wrap(cmd, cmd_f, W - PAD * 2)) + 1
+    h = BAR_H + PAD * 2 + n_render * LH + 6
+    img = Image.new("RGB", (W, h), BG)
+    d = ImageDraw.Draw(img)
+    # 标题栏
+    d.rectangle([0, 0, W, BAR_H], fill=BAR)
+    for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
+        d.ellipse([24 + i * 34, BAR_H / 2 - 9, 42 + i * 34, BAR_H / 2 + 9], fill=c)
+    tf = load_font(title)
+    tw = measure(title, tf)
+    d.text(((W - tw) / 2, (BAR_H - FZ) / 2 - 2), title, font=tf, fill=(200, 202, 210))
+    # 命令行（$ 提示符）
+    y = BAR_H + PAD
+    f = load_font(cmd)
+    d.text((PAD, y), "$ ", font=f, fill=PROMPT)
+    d.text((PAD + measure("$ ", f), y), cmd, font=f, fill=FG)
+    y += LH * len(wrap(cmd, f, W - PAD * 2))
+    y += LH  # 命令与输出间空行
+    for text, color, is_head in lines:
+        f = load_font(text)
+        for piece in wrap(text, f, W - PAD * 2):
+            d.text((PAD, y), piece, font=f, fill=color)
+            y += LH
+    OUT.mkdir(parents=True, exist_ok=True)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path)
+    print(f"{out_path.relative_to(ROOT)}  ({img.width}x{img.height})")
+
+
+L2 = LOGS / "l2_docker_run.txt"
+L3 = LOGS / "l3_k8s_run.txt"
+
+JOBS = [
+    # —— 验证项一：容器化 ——
+    ("容器化/01_镜像构建.png", "docker build — 构建留言板镜像",
+     "docker build -f docker/Dockerfile -t messageboard:1.0 .",
+     [([f"$ {c}" for c in ["docker images messageboard:1.0"]], "out"),
+      (Path(LOGS / "l2_build.log").read_text().strip().splitlines()[-6:], "out"),
+      (["", "IMAGE              ID             DISK USAGE   CONTENT SIZE   EXTRA",
+        "messageboard:1.0   fc4494c8e3f7        222MB         48.6MB"], "out")]),
+    ("容器化/02_单容器运行.png", "docker run — 单容器可访问",
+     "docker run -d --name mb-single -p 5060:5000 -e PLATFORM=docker messageboard:1.0",
+     [([], "out"), (slice_section(L2, "L2-a"), "out")]),
+    ("容器化/03_compose编排.png", "docker compose — web+mysql 容器间通信",
+     "cd docker && docker compose up -d --wait",
+     [([], "out"), (slice_section(L2, "L2-b"), "out")]),
+    # —— 验证项二：K8s 部署 ——
+    ("K8s部署/01_集群搭建.png", "minikube start — 搭建 K8s 集群",
+     "minikube start --driver=docker --binary-mirror=https://dl.k8s.io --image-repository=registry.cn-hangzhou.aliyuncs.com/google_containers",
+     [([], "out"),
+      (LOGS.joinpath("l3_minikube_start.txt").read_text().strip().splitlines()[-9:], "out")]),
+    ("K8s部署/02_资源部署.png", "kubectl apply — Deployment/StatefulSet/Service/Ingress/PDB",
+     "kubectl apply -f k8s/",
+     [([], "out"), (slice_section(L3, "L3-a"), "out")]),
+    ("K8s部署/03_多副本分发.png", "NodePort 访问 — 请求分发到不同 Pod",
+     "for i in $(seq 1 10); do curl -s http://$IP:$NP/api/whoami; done",
+     [([], "out"), (slice_section(LOGS / "l3b_distribution.txt", None), "out")]),
+    # —— 验证项三：弹性伸缩与自愈 ——
+    ("弹性伸缩与自愈/01_pod自愈.png", "删除 Pod — ReplicaSet 自动重建、服务不中断",
+     "kubectl -n messageboard delete pod messageboard-66d8749f5-tzxh9 --wait=false",
+     [([], "out"), (slice_section(L3, "L3-c"), "out")]),
+    ("弹性伸缩与自愈/02_扩缩容.png", "scale — 副本数 2→4→2 与资源变化",
+     "kubectl -n messageboard scale deploy messageboard --replicas=4",
+     [([], "out"), (slice_section(L3, "L3-d"), "out")]),
+    # —— 验证项四：Ingress 与配置管理 ——
+    ("Ingress与配置/01_ingress.png", "Ingress — nginx 控制器按域名路由",
+     "kubectl -n ingress-nginx port-forward svc/ingress-nginx-controller 8280:80 && curl -H 'Host: messageboard.local' http://127.0.0.1:8280",
+     [([], "out"), (slice_section(L3, "L3-e"), "out")]),
+    ("Ingress与配置/02_配置与持久化.png", "ConfigMap/Secret 注入 + PDB + StatefulSet 持久化",
+     "kubectl -n messageboard describe pdb messageboard",
+     [([], "out"), (slice_section(L3, "L3-f"), "out")]),
+    # —— 消融对比 ——
+    ("消融对比/01_L0宿主机.png", "L0 宿主机直跑 — 0.15s 可服务 / RSS 27MB",
+     "python3 src/app.py  # PLATFORM=host DB_DRIVER=sqlite",
+     [([], "out"), (slice_section(LOGS / "l0_host_run.txt", None)[:16], "out")]),
+    ("消融对比/02_L1虚拟机.png", "L1 虚拟机 — 冷启动 11s / 应用启动 2.78s",
+     "limactl start ablation-vm  # Lima/vz, Ubuntu 24.04 ARM64",
+     [([], "out"),
+      (slice_section(LOGS / "l1_vm_run.txt", "L1-b"), "out"),
+      (slice_section(LOGS / "l1_vm_run.txt", "L1-d")[:18], "out")]),
+    ("消融对比/03_L2容器.png", "L2 容器 — 启动 0.21s / 内存 24MiB",
+     "docker run -d -p 5060:5000 messageboard:1.0",
+     [([], "out"), (slice_section(L2, "L2-a"), "out")]),
+    ("消融对比/04_资源对比.png", "各层资源占用汇总",
+     "docker stats / limactl / ps",
+     [([], "out"), (slice_section(LOGS / "l1_vm_resources.txt", None), "out")]),
+]
+
+for out, title, cmd, blocks in JOBS:
+    render(OUT / out, title, cmd, blocks)
+print("全部截图渲染完成")

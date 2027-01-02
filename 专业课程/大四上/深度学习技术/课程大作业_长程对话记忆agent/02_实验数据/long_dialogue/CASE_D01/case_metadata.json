@@ -1,0 +1,12 @@
+{
+  "case_id": "CASE_D01",
+  "split": "dev",
+  "language": "English",
+  "speaker_names": [
+    "Caroline",
+    "Melanie"
+  ],
+  "initial_session_count": 13,
+  "update_session_count": 6,
+  "images": "Original image attachments and captions are omitted; no selected question requires them."
+}

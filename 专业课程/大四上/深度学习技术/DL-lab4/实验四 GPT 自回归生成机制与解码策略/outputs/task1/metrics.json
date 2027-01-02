@@ -1,0 +1,84 @@
+{
+  "prompt": "The future of artificial intelligence is",
+  "tokens": [
+    "The",
+    "Ġfuture",
+    "Ġof",
+    "Ġartificial",
+    "Ġintelligence",
+    "Ġis"
+  ],
+  "input_ids": [
+    464,
+    2003,
+    286,
+    11666,
+    4430,
+    318
+  ],
+  "input_shape": [
+    1,
+    6
+  ],
+  "logits_shape": [
+    1,
+    6,
+    50257
+  ],
+  "vocab_size": 50257,
+  "top5": [
+    {
+      "rank": 1,
+      "token": "Ġnot",
+      "token_id": 407,
+      "probability": 0.06942024827003479
+    },
+    {
+      "rank": 2,
+      "token": "Ġa",
+      "token_id": 257,
+      "probability": 0.06280646473169327
+    },
+    {
+      "rank": 3,
+      "token": "Ġin",
+      "token_id": 287,
+      "probability": 0.04908943548798561
+    },
+    {
+      "rank": 4,
+      "token": "Ġstill",
+      "token_id": 991,
+      "probability": 0.04409825801849365
+    },
+    {
+      "rank": 5,
+      "token": "Ġuncertain",
+      "token_id": 8627,
+      "probability": 0.025387920439243317
+    }
+  ],
+  "generated_token_count": 8,
+  "manual_new_ids": [
+    407,
+    1865,
+    1598,
+    13,
+    198,
+    198,
+    198,
+    198
+  ],
+  "generate_new_ids": [
+    407,
+    1865,
+    1598,
+    13,
+    198,
+    198,
+    198,
+    198
+  ],
+  "greedy_match": true,
+  "elapsed_seconds": 0.5184520000038901
+}

@@ -1,0 +1,27 @@
+# 命名空间 + 配置注入：ConfigMap 放明文配置，Secret 放敏感凭据
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: messageboard
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: messageboard
+data:
+  DB_DRIVER: "mysql"
+  DB_HOST: "mysql"
+  DB_PORT: "3306"
+  DB_NAME: "messageboard"
+  APP_GREETING: "Hello from Kubernetes!"
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: db-secret
+  namespace: messageboard
+type: Opaque
+stringData:
+  DB_USER: "root"
+  DB_PASSWORD: "mbs3cret"

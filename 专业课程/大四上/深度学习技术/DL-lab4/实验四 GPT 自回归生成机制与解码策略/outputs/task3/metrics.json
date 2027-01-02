@@ -1,0 +1,68 @@
+{
+  "prompt": "Once upon a time in a small town",
+  "seed": 42,
+  "max_new_tokens": 40,
+  "strategies": [
+    {
+      "strategy": "Greedy",
+      "do_sample": false,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "seed": 42,
+      "max_new_tokens": 40,
+      "elapsed_seconds": 0.8418050999971456,
+      "generated_text": "Once upon a time in a small town, a man in a white shirt and a black shirt and a black shirt and a black shirt and a black shirt and a black shirt and a black shirt and a black shirt and a black shirt and",
+      "generated_token_count": 40
+    },
+    {
+      "strategy": "Temperature 0.5",
+      "do_sample": true,
+      "temperature": 0.5,
+      "top_k": 0,
+      "top_p": 1.0,
+      "seed": 42,
+      "max_new_tokens": 40,
+      "elapsed_seconds": 0.7452558000004501,
+      "generated_text": "Once upon a time in a small town, a man in the middle of the street began to question whether he was a man who had a gun. \"I don't know what he was, but I don't know,\" he said.",
+      "generated_token_count": 40
+    },
+    {
+      "strategy": "Temperature 1.2",
+      "do_sample": true,
+      "temperature": 1.2,
+      "top_k": 0,
+      "top_p": 1.0,
+      "seed": 42,
+      "max_new_tokens": 40,
+      "elapsed_seconds": 0.7577737999963574,
+      "generated_text": "Once upon a time in a small town, a catfish you can easily beat to a mook……guys with arachneid joltesparks and tall eggs but so much fur your only symbolic item when searching for this large",
+      "generated_token_count": 40
+    },
+    {
+      "strategy": "Top-k 20",
+      "do_sample": true,
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 1.0,
+      "seed": 42,
+      "max_new_tokens": 40,
+      "elapsed_seconds": 0.77903150000202,
+      "generated_text": "Once upon a time in a small town, a town in the middle of the South African country, a large village with a large, white population, there was no reason not to be alarmed about the growing power of the police and of this",
+      "generated_token_count": 40
+    },
+    {
+      "strategy": "Top-p 0.90",
+      "do_sample": true,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 0.9,
+      "seed": 42,
+      "max_new_tokens": 40,
+      "elapsed_seconds": 1.1780613000009907,
+      "generated_text": "Once upon a time in a small town, a catfish you can easily tame and change everything in a pet's life in less than a minute. Once again, for the first time, a catfish should be grown naturally and this isn",
+      "generated_token_count": 40
+    }
+  ],
+  "elapsed_seconds": 4.301927499996964
+}

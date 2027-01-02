@@ -1,0 +1,48 @@
+{
+  "name": "workflow-approval-middleware",
+  "version": "0.1.0",
+  "description": "工作流编排与人工审批中间件",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:ui": "vitest --ui",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "deliver:report": "node ./deliverables/build-report-docx.mjs && powershell -ExecutionPolicy Bypass -File .\\deliverables\\render-report-word.ps1",
+    "deliver:deck": "node ./deliverables/build-demo-deck.mjs",
+    "deliver:all": "node ./deliverables/build-all.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "docx": "^9.7.1",
+    "express": "^5.1.0",
+    "js-yaml": "^4.1.0",
+    "pino": "^9.5.0",
+    "pino-pretty": "^13.0.0",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.10.0",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.5.13",
+    "eslint": "^9.16.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

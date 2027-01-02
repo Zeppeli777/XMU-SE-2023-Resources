@@ -1,7 +1,7 @@
 {
   "tag": "large-files-v1",
-  "count": 36,
-  "total_bytes": 516293299,
+  "count": 52,
+  "total_bytes": 935968734,
   "files": [
     {
       "original_path": "专业课程/大三上/JavaEE/lab4-test-jtl/带Redis线程池1000.zip",
@@ -50,6 +50,126 @@
       "sha256": "005ee9fc3ddc922246a0388894536f640c2e7b3a7b3ff9bf39ad26d9ec27d73a",
       "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.3.png",
       "asset_actual": "OOAD2024.3.png"
+    },
+    {
+      "original_path": "专业课程/大三下/人工智能导论/1_人工智能导论全套课件(1)(1)(2).ppt",
+      "asset": "1_人工智能导论全套课件(1)(1)(2).ppt",
+      "size_bytes": 10152960,
+      "sha256": "3d49f74d66c71774f4ea834f2fd4fc4d8215b5d6eef9787e11defa3f128d566d",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-full-slides.ppt",
+      "asset_actual": "ai-intro-full-slides.ppt"
+    },
+    {
+      "original_path": "专业课程/大三下/人工智能导论/【姓名】(【学号】).zip",
+      "asset": "【姓名】(【学号】).zip",
+      "size_bytes": 8050276,
+      "sha256": "b897dd9df84f47f11a004d66cb04e05283ce66a5af8964c238831d4d452cfba5",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-all-submission.zip",
+      "asset_actual": "ai-intro-all-submission.zip"
+    },
+    {
+      "original_path": "专业课程/大三下/人工智能导论/【姓名】(【学号】)/【姓名】_六次实验.zip",
+      "asset": "【姓名】_六次实验.zip",
+      "size_bytes": 5346431,
+      "sha256": "5263130dea4d21fc277c826a1aa0593b092276843c1bbeef037d0b65021a75dd",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-six-labs.zip",
+      "asset_actual": "ai-intro-six-labs.zip"
+    },
+    {
+      "original_path": "专业课程/大三下/人工智能导论/参考文献.zip",
+      "asset": "参考文献.zip",
+      "size_bytes": 28489343,
+      "sha256": "b7afb0acb84caf38ee425ef7b3e86672efa59a5f2210a4769a472c8764afef70",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-references.zip",
+      "asset_actual": "ai-intro-references.zip"
+    },
+    {
+      "original_path": "专业课程/大三下/人工智能导论/文献汇报.pptx",
+      "asset": "文献汇报.pptx",
+      "size_bytes": 9648336,
+      "sha256": "ac3b96992d436efd2448c7285e69805a9d283bdf5500f52f0004108ddfed1879",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-paper-presentation.pptx",
+      "asset_actual": "ai-intro-paper-presentation.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/人工智能导论/论文与汇报PPT.zip",
+      "asset": "论文与汇报PPT.zip",
+      "size_bytes": 37508108,
+      "sha256": "1bf2f2ef321cdc0f2de77c43c37e845db2af03b256f8da98eaddde5fa95c9d81",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-papers-and-ppt.zip",
+      "asset_actual": "ai-intro-papers-and-ppt.zip"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/作业/【学号】【姓名】[2].zip",
+      "asset": "【学号】【姓名】[2].zip",
+      "size_bytes": 7812715,
+      "sha256": "805d4bae81c1c749ed4208cd06a616671b0cf662434bff56e6c122b1f077cf6a",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-homework-2.zip",
+      "asset_actual": "sa-homework-2.zip"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/Code.rar",
+      "asset": "Code.rar",
+      "size_bytes": 31675167,
+      "sha256": "d870d62e5f8dd72f5aea607b3ad9e10866dd9be63ebc1a920ce68510ac01e009",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-slides-code.rar",
+      "asset_actual": "sa-slides-code.rar"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/SA 第0章 软件工程50年.pptx",
+      "asset": "SA 第0章 软件工程50年.pptx",
+      "size_bytes": 93716728,
+      "sha256": "6c1eac71af8bf5b94d13006741178c7d20d7ca5813111793fce304eb75994116",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch00-se-50years.pptx",
+      "asset_actual": "sa-ch00-se-50years.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/SA 第1章 概述.pptx",
+      "asset": "SA 第1章 概述.pptx",
+      "size_bytes": 33242065,
+      "sha256": "2a30a3b4ba538cee97c5e2d24419e180a77e8324cd1dec077dc1683d1c084c24",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch01-overview.pptx",
+      "asset_actual": "sa-ch01-overview.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/SA 第3章 软件体系结构的层次性 .pptx",
+      "asset": "SA 第3章 软件体系结构的层次性 .pptx",
+      "size_bytes": 60264489,
+      "sha256": "5990664ed2e9643a5d5e3e895e83d021a1ba5e229897adf860b93ef258b4605e",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch03-layers.pptx",
+      "asset_actual": "sa-ch03-layers.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/SA 第4章 软件体系结构的设计原理.pptx",
+      "asset": "SA 第4章 软件体系结构的设计原理.pptx",
+      "size_bytes": 9352427,
+      "sha256": "72875b4907f76bd3c256586915d77ca6d107819060bf471ac3386d418d426cf7",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch04-design-principles.pptx",
+      "asset_actual": "sa-ch04-design-principles.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/SA 第6章 体系结构的一般描述.pptx",
+      "asset": "SA 第6章 体系结构的一般描述.pptx",
+      "size_bytes": 5518978,
+      "sha256": "d043b42052d67d70ace5bd4d5737f4de71d0cc9d08c959e96940f488b572dc03",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch06-general-description.pptx",
+      "asset_actual": "sa-ch06-general-description.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/软件体系结构/课件/SA 第7章 体系结构设计模式.pptx",
+      "asset": "SA 第7章 体系结构设计模式.pptx",
+      "size_bytes": 33198307,
+      "sha256": "e2610854cfd8ca79d5cc0ff30af082703ff2bbcc7732e3e1bae7b3c6250decd4",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch07-design-patterns.pptx",
+      "asset_actual": "sa-ch07-design-patterns.pptx"
+    },
+    {
+      "original_path": "专业课程/大三下/软件项目管理/第四章 软件项目的时间管理（2023）.pptx",
+      "asset": "第四章 软件项目的时间管理（2023）.pptx",
+      "size_bytes": 8599094,
+      "sha256": "bdf8d296b3c51e8ef9e4ebf7a577ace04280b80f3c765a75cb999b0ef80c823d",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/spm-ch04-time-management-2023.pptx",
+      "asset_actual": "spm-ch04-time-management-2023.pptx"
     },
     {
       "original_path": "专业课程/大二下/图形学/实验课件（部分带答案）/实验2/【学号】_【姓名】.docx",
@@ -266,6 +386,14 @@
       "sha256": "350e5b43982cef05c46c543462b554557c75cfcc70a5922cd893ddd71b75a3bf",
       "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Linux.docx",
       "asset_actual": "Linux.docx"
+    },
+    {
+      "original_path": "专业课程/大四上/ERP原理与实践/2026-2027学年（ERP原理与实践）课件.zip",
+      "asset": "2026-2027学年（ERP原理与实践）课件.zip",
+      "size_bytes": 37100011,
+      "sha256": "80f3f49dd0464957da0f20f9319188a936cf7a218a09c42a7ecdcaf449085f9a",
+      "url": "https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/erp-2026-2027-slides.zip",
+      "asset_actual": "erp-2026-2027-slides.zip"
     },
     {
       "original_path": "攻略/校内资源使用/官方材料/2023新生入馆培训-9.28版.pdf",

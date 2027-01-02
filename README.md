@@ -46,6 +46,21 @@
 | `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案1.png` | 7.0 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.1.png) |
 | `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案2.png` | 6.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.2.png) |
 | `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案3.png` | 5.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.3.png) |
+| `专业课程/大三下/人工智能导论/1_人工智能导论全套课件(1)(1)(2).ppt` | 9.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-full-slides.ppt) |
+| `专业课程/大三下/人工智能导论/【姓名】(【学号】).zip` | 7.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-all-submission.zip) |
+| `专业课程/大三下/人工智能导论/【姓名】(【学号】)/【姓名】_六次实验.zip` | 5.1 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-six-labs.zip) |
+| `专业课程/大三下/人工智能导论/参考文献.zip` | 27.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-references.zip) |
+| `专业课程/大三下/人工智能导论/文献汇报.pptx` | 9.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-paper-presentation.pptx) |
+| `专业课程/大三下/人工智能导论/论文与汇报PPT.zip` | 35.8 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ai-intro-papers-and-ppt.zip) |
+| `专业课程/大三下/软件体系结构/作业/【学号】【姓名】[2].zip` | 7.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-homework-2.zip) |
+| `专业课程/大三下/软件体系结构/课件/Code.rar` | 30.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-slides-code.rar) |
+| `专业课程/大三下/软件体系结构/课件/SA 第0章 软件工程50年.pptx` | 89.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch00-se-50years.pptx) |
+| `专业课程/大三下/软件体系结构/课件/SA 第1章 概述.pptx` | 31.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch01-overview.pptx) |
+| `专业课程/大三下/软件体系结构/课件/SA 第3章 软件体系结构的层次性 .pptx` | 57.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch03-layers.pptx) |
+| `专业课程/大三下/软件体系结构/课件/SA 第4章 软件体系结构的设计原理.pptx` | 8.9 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch04-design-principles.pptx) |
+| `专业课程/大三下/软件体系结构/课件/SA 第6章 体系结构的一般描述.pptx` | 5.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch06-general-description.pptx) |
+| `专业课程/大三下/软件体系结构/课件/SA 第7章 体系结构设计模式.pptx` | 31.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/sa-ch07-design-patterns.pptx) |
+| `专业课程/大三下/软件项目管理/第四章 软件项目的时间管理（2023）.pptx` | 8.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/spm-ch04-time-management-2023.pptx) |
 | `专业课程/大二下/图形学/实验课件（部分带答案）/实验2/【学号】_【姓名】.docx` | 5.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/_.docx) |
 | `专业课程/大二下/图形学/实验课件（部分带答案）/实验3/实验3/exp3.pptx` | 10.0 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/exp3.pptx) |
 | `专业课程/大二下/图形学/实验课件（部分带答案）/实验6/附加作业动画.gif` | 8.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/default.gif) |
@@ -73,6 +88,7 @@
 | `专业课程/大二下/计算机网络/计算机网络课程实验手册（20220412）.pdf` | 11.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/20220412.pdf) |
 | `专业课程/大二小学期/java程序设计实践/12+第12组.docx` | 12.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/12%2B.12.docx) |
 | `专业课程/大二小学期/java程序设计实践/Linux实训安排.docx` | 31.9 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Linux.docx) |
+| `专业课程/大四上/ERP原理与实践/2026-2027学年（ERP原理与实践）课件.zip` | 35.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/erp-2026-2027-slides.zip) |
 | `攻略/校内资源使用/官方材料/2023新生入馆培训-9.28版.pdf` | 13.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/2023.-9.28.pdf) |
 | `校选/数据可视化表达基础/Python数据分析基础教程：NumPy学习指南（第2版）.pdf` | 5.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Python.NumPy.2.pdf) |
 | `校选/数据可视化表达基础/《对比Excel，轻松学习Python数据分析》.pdf` | 10.6 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Excel.Python.pdf) |

@@ -40,26 +40,26 @@
 
 | 原路径 | 大小 | 下载 |
 |---|---:|---|
-| `专业课程/大三上/JavaEE/lab4-test-jtl/带Redis线程池1000.zip` | 14.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E5%B8%A6Redis%E7%BA%BF%E7%A8%8B%E6%B1%A01000.zip) |
-| `专业课程/大三上/JavaEE/lab4-test-jtl/线程池1000.zip` | 13.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%BA%BF%E7%A8%8B%E6%B1%A01000.zip) |
-| `专业课程/大三上/JavaEE/lab4-test-jtl/线程池600.zip` | 5.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%BA%BF%E7%A8%8B%E6%B1%A0600.zip) |
-| `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案1.png` | 7.0 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%881.png) |
-| `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案2.png` | 6.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%882.png) |
-| `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案3.png` | 5.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%883.png) |
-| `专业课程/大二下/图形学/实验课件（部分带答案）/实验2/【学号】_【姓名】.docx` | 5.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91_%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91.docx) |
+| `专业课程/大三上/JavaEE/lab4-test-jtl/带Redis线程池1000.zip` | 14.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Redis.1000.zip) |
+| `专业课程/大三上/JavaEE/lab4-test-jtl/线程池1000.zip` | 13.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/1000.zip) |
+| `专业课程/大三上/JavaEE/lab4-test-jtl/线程池600.zip` | 5.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/600.zip) |
+| `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案1.png` | 7.0 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.1.png) |
+| `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案2.png` | 6.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.2.png) |
+| `专业课程/大三上/OOAD/2019-2024试卷及答案/OOAD2024参考答案3.png` | 5.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/OOAD2024.3.png) |
+| `专业课程/大二下/图形学/实验课件（部分带答案）/实验2/【学号】_【姓名】.docx` | 5.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/_.docx) |
 | `专业课程/大二下/图形学/实验课件（部分带答案）/实验3/实验3/exp3.pptx` | 10.0 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/exp3.pptx) |
-| `专业课程/大二下/图形学/实验课件（部分带答案）/实验6/附加作业动画.gif` | 8.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E9%99%84%E5%8A%A0%E4%BD%9C%E4%B8%9A%E5%8A%A8%E7%94%BB.gif) |
+| `专业课程/大二下/图形学/实验课件（部分带答案）/实验6/附加作业动画.gif` | 8.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/default.gif) |
 | `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/ImageMagick-7.1.1-47-Q16-x64-dll.exe` | 22.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ImageMagick-7.1.1-47-Q16-x64-dll.exe) |
-| `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/task1演示视频.mp4` | 6.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/task1%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4) |
-| `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/task2演示视频.mp4` | 31.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/task2%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4) |
-| `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/贝塞尔曲面优秀案例.mp4` | 91.1 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E8%B4%9D%E5%A1%9E%E5%B0%94%E6%9B%B2%E9%9D%A2%E4%BC%98%E7%A7%80%E6%A1%88%E4%BE%8B.mp4) |
-| `专业课程/大二下/图形学/实验（个人答案）/exp2打包/【学号】_【姓名】.zip` | 5.6 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91_%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91.zip) |
-| `专业课程/大二下/图形学/实验（个人答案）/exp2打包/【学号】_【姓名】_实验2报告.docx` | 5.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91_%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91_%E5%AE%9E%E9%AA%8C2%E6%8A%A5%E5%91%8A.docx) |
-| `专业课程/大二下/图形学/课件/L6 shading1.pptx` | 5.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L6%20shading1.pptx) |
-| `专业课程/大二下/图形学/课件/L8 Geometry.pptx` | 25.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L8%20Geometry.pptx) |
-| `专业课程/大二下/图形学/课件/L9 Animation.zip` | 26.8 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L9%20Animation.zip) |
-| `专业课程/大二下/数据库系统概论/作业/第一章作业-【姓名】-【学号】.docx` | 4.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%AC%AC%E4%B8%80%E7%AB%A0%E4%BD%9C%E4%B8%9A-%E3%80%90%E5%A7%93%E5%90%8D%E3%80%91-%E3%80%90%E5%AD%A6%E5%8F%B7%E3%80%91.docx) |
-| `专业课程/大二下/数据库系统概论/课件/3.2 补充openGauss SQL.pptx` | 6.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/3.2%20%E8%A1%A5%E5%85%85openGauss%20SQL.pptx) |
+| `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/task1演示视频.mp4` | 6.2 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/task1.mp4) |
+| `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/task2演示视频.mp4` | 31.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/task2.mp4) |
+| `专业课程/大二下/图形学/实验课件（部分带答案）/实验7/贝塞尔曲面优秀案例.mp4` | 91.1 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/default.mp4) |
+| `专业课程/大二下/图形学/实验（个人答案）/exp2打包/【学号】_【姓名】.zip` | 5.6 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/_.zip) |
+| `专业课程/大二下/图形学/实验（个人答案）/exp2打包/【学号】_【姓名】_实验2报告.docx` | 5.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/_._.2.docx) |
+| `专业课程/大二下/图形学/课件/L6 shading1.pptx` | 5.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L6.shading1.pptx) |
+| `专业课程/大二下/图形学/课件/L8 Geometry.pptx` | 25.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L8.Geometry.pptx) |
+| `专业课程/大二下/图形学/课件/L9 Animation.zip` | 26.8 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/L9.Animation.zip) |
+| `专业课程/大二下/数据库系统概论/作业/第一章作业-【姓名】-【学号】.docx` | 4.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/-.-.docx) |
+| `专业课程/大二下/数据库系统概论/课件/3.2 补充openGauss SQL.pptx` | 6.7 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/3.2.openGauss.SQL.pptx) |
 | `专业课程/大二下/游戏设计/Exp4.zip` | 9.1 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Exp4.zip) |
 | `专业课程/大二下/游戏设计/Exp7.zip` | 5.9 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Exp7.zip) |
 | `专业课程/大二下/游戏设计/ProjectInfo.pdf` | 9.9 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/ProjectInfo.pdf) |
@@ -68,14 +68,14 @@
 | `专业课程/大二下/游戏设计/Tutorial-4.pdf` | 12.0 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-4.pdf) |
 | `专业课程/大二下/游戏设计/Tutorial-5.pdf` | 16.8 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-5.pdf) |
 | `专业课程/大二下/游戏设计/Tutorial-6.pdf` | 12.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Tutorial-6.pdf) |
-| `专业课程/大二下/计算机组成原理/实验/第4次实验.zip` | 7.8 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E7%AC%AC4%E6%AC%A1%E5%AE%9E%E9%AA%8C.zip) |
+| `专业课程/大二下/计算机组成原理/实验/第4次实验.zip` | 7.8 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/4.zip) |
 | `专业课程/大二下/计算机网络/slides/integrated-printable-version.pdf` | 8.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/integrated-printable-version.pdf) |
-| `专业课程/大二下/计算机网络/计算机网络课程实验手册（20220412）.pdf` | 11.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E8%AF%BE%E7%A8%8B%E5%AE%9E%E9%AA%8C%E6%89%8B%E5%86%8C%EF%BC%8820220412%EF%BC%89.pdf) |
-| `专业课程/大二小学期/java程序设计实践/12+第12组.docx` | 12.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/12%2B%E7%AC%AC12%E7%BB%84.docx) |
-| `专业课程/大二小学期/java程序设计实践/Linux实训安排.docx` | 31.9 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Linux%E5%AE%9E%E8%AE%AD%E5%AE%89%E6%8E%92.docx) |
-| `攻略/校内资源使用/官方材料/2023新生入馆培训-9.28版.pdf` | 13.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/2023%E6%96%B0%E7%94%9F%E5%85%A5%E9%A6%86%E5%9F%B9%E8%AE%AD-9.28%E7%89%88.pdf) |
-| `校选/数据可视化表达基础/Python数据分析基础教程：NumPy学习指南（第2版）.pdf` | 5.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Python%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B%EF%BC%9ANumPy%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89.pdf) |
-| `校选/数据可视化表达基础/《对比Excel，轻松学习Python数据分析》.pdf` | 10.6 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/%E3%80%8A%E5%AF%B9%E6%AF%94Excel%EF%BC%8C%E8%BD%BB%E6%9D%BE%E5%AD%A6%E4%B9%A0Python%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E3%80%8B.pdf) |
+| `专业课程/大二下/计算机网络/计算机网络课程实验手册（20220412）.pdf` | 11.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/20220412.pdf) |
+| `专业课程/大二小学期/java程序设计实践/12+第12组.docx` | 12.5 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/12%2B.12.docx) |
+| `专业课程/大二小学期/java程序设计实践/Linux实训安排.docx` | 31.9 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Linux.docx) |
+| `攻略/校内资源使用/官方材料/2023新生入馆培训-9.28版.pdf` | 13.3 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/2023.-9.28.pdf) |
+| `校选/数据可视化表达基础/Python数据分析基础教程：NumPy学习指南（第2版）.pdf` | 5.4 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Python.NumPy.2.pdf) |
+| `校选/数据可视化表达基础/《对比Excel，轻松学习Python数据分析》.pdf` | 10.6 MiB | [下载](https://github.com/Zeppeli777/XMU-SE-2023-Resources/releases/download/large-files-v1/Excel.Python.pdf) |
 
 只想看某门课时，可以稀疏克隆，避免下载全部资料：
 
